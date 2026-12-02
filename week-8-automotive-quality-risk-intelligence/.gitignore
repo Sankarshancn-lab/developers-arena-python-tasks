@@ -38,9 +38,7 @@ desktop.ini
 # Large processed analytical datasets
 /data/processed/
 
-# Submission CSV datasets - local until privacy review
-/data/raw_data.csv
-/data/cleaned_data.csv
+
 
 # Local annotation reference - pending content review
 /docs/symptom_annotation_reference.csv
