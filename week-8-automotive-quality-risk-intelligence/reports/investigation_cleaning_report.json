@@ -1,0 +1,35 @@
+{
+    "raw_records": 154505,
+    "unique_investigations": 5361,
+    "vehicle_component_relationships": 51920,
+    "repeated_relationship_rows_removed": 102585,
+    "manufacturer_relationships": 4462,
+    "multiple_manufacturer_investigations": 229,
+    "opened_in_study_period": 193,
+    "earlier_confirmed_overlap": 62,
+    "earlier_unknown_closure": 43,
+    "missing_opening_date": 108,
+    "missing_closing_date": 228,
+    "invalid_date_sequences": 3,
+    "documented_recall_links": 2901,
+    "matched_study_period_links": 52,
+    "matched_investigations": 33,
+    "matched_recall_campaigns": 52,
+    "recall_before_investigation_opening_links": 2,
+    "recall_linkage_coverage_percent": 1.14,
+    "annual_investigation_counts": {
+        "2020": 31,
+        "2021": 35,
+        "2022": 27,
+        "2023": 42,
+        "2024": 58
+    },
+    "study_period_categories": {
+        "OUTSIDE_STUDY_PERIOD": 4952,
+        "OPENED_IN_PERIOD": 193,
+        "UNKNOWN_OPENING_DATE": 108,
+        "EARLIER_CONFIRMED_OVERLAP": 62,
+        "EARLIER_UNKNOWN_CLOSURE": 43,
+        "INVALID_DATE_SEQUENCE": 3
+    }
+}

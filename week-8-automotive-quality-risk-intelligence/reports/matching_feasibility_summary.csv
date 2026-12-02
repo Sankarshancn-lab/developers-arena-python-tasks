@@ -1,0 +1,5 @@
+matching_level,eligible_complaint_relationships,eligible_recall_relationships,unique_complaint_keys,unique_recall_keys,common_matching_keys,matched_complaint_relationships,matched_unique_complaints,matched_recall_campaigns,overall_relationship_coverage_percent,eligible_relationship_coverage_percent,unique_complaint_coverage_percent,recall_campaign_coverage_percent
+L1_MAKE_MODEL,413027,36780,2680,3596,1452,384896,271790,3315,93.14,93.19,93.41,72.91
+L2_VEHICLE_COHORT,412865,36740,10662,14565,4544,295345,208917,2831,71.47,71.54,71.81,62.26
+L3_COMPONENT_FAMILY,371856,36720,58199,26695,5757,84257,75480,2023,20.39,22.66,25.94,44.49
+L4_EXACT_COMPONENT,371856,36720,75126,33154,1475,13122,12870,663,3.18,3.53,4.42,14.58

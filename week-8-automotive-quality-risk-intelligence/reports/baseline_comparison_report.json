@@ -1,0 +1,32 @@
+{
+    "pipeline_version": "1.0.0",
+    "created_at_utc": "2026-12-01T11:37:33.303834+00:00",
+    "evaluation_horizon_days": 180,
+    "investigation_budget_per_month": 20,
+    "active_candidate_observations": 233731,
+    "active_candidate_recall_associations": 5637,
+    "active_candidate_association_rate_pct": 2.411747,
+    "original_quality_alerts": 10900,
+    "original_associated_alerts": 577,
+    "selection_methods": 3,
+    "ranking_methods": 3,
+    "total_selection_records": 36300,
+    "equal_monthly_budgets_verified": true,
+    "recall_outcomes_used_for_ranking": false,
+    "risk_scores_modified": false,
+    "thresholds_modified": false,
+    "machine_learning_models_trained": false,
+    "execution_seconds": 4.966,
+    "file_sha256": {
+        "data/processed/temporal_risk_features.parquet": "1923cebaeb4bd84b5e6a252ce15d93f831e218051dfea7ea16d4f698bf9bae18",
+        "data/processed/quality_alert_panel.parquet": "3777900dcd2336c09407bd9f759a225a6504037f7aacea89890831603d440f21",
+        "data/processed/alert_validation_results.parquet": "2dacd253eabe49bd0b9210b75b9c4886e2906c859746439ad74058b874a7a81f",
+        "data/processed/recall_validation_relationships.parquet": "b4d9e54b279703325c95844e5a161e6fb625d236e329905b4908415479c6416f",
+        "reports/baseline_comparison_metrics.csv": "2e8f45def1804d43a47c9faaf2add4d6908172933e0325693d243ab2b5843d5a",
+        "reports/baseline_monthly_comparison.csv": "ac89bbb69887617f8c0bd2e98279756c1081f74498d57fa1936da44814c45615",
+        "data/processed/baseline_selected_observations.parquet": "dff581794bcbf2204549fff06383696dba113d81ba80845a35b1372162b54200",
+        "docs/baseline_comparison_methodology.md": "00472c21c37252d57f33bf936a4fe3e6595940a0a13d0c0f2dbd53af794345a5",
+        "src/recall_baseline_comparison.py": "440df87a3797278151a948058b7b2dda42d456cbbb1338b1c8d1b120b750b20b"
+    },
+    "integrity_checks_passed": true
+}

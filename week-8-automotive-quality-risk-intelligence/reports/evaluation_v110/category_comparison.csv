@@ -1,0 +1,21 @@
+symptom_id,symptom_name,decisions_baseline,positive_support_baseline,predicted_positive_baseline,true_positive_baseline,false_positive_baseline,false_negative_baseline,true_negative_baseline,precision_baseline,recall_baseline,f1_score_baseline,specificity_baseline,accuracy_baseline,supported_category_baseline,decisions_upgraded,positive_support_upgraded,predicted_positive_upgraded,true_positive_upgraded,false_positive_upgraded,false_negative_upgraded,true_negative_upgraded,precision_upgraded,recall_upgraded,f1_score_upgraded,specificity_upgraded,accuracy_upgraded,supported_category_upgraded,recall_change,f1_change
+SYM001,Engine stalling,30,3,0,0,0,3,27,NA,0.0,0.0,1.0,0.9,True,30,3,3,3,0,0,27,1.0,1.0,1.0,1.0,1.0,True,1.0,1.0
+SYM002,Loss of propulsion power,30,3,0,0,0,3,27,NA,0.0,0.0,1.0,0.9,True,30,3,0,0,0,3,27,NA,0.0,0.0,1.0,0.9,True,0.0,0.0
+SYM003,Engine overheating,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,NA,NA
+SYM004,Excessive oil consumption,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,NA,NA
+SYM005,Engine knocking,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,NA,NA
+SYM006,Braking malfunction,30,3,0,0,0,3,27,NA,0.0,0.0,1.0,0.9,True,30,3,1,1,0,2,27,1.0,0.3333333333333333,0.5,1.0,0.9333333333333333,True,0.3333333333333333,0.5
+SYM007,Unexpected braking,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,NA,NA
+SYM008,Steering difficulty,30,3,0,0,0,3,27,NA,0.0,0.0,1.0,0.9,True,30,3,0,0,0,3,27,NA,0.0,0.0,1.0,0.9,True,0.0,0.0
+SYM009,Steering assist loss,30,1,1,1,0,0,29,1.0,1.0,1.0,1.0,1.0,True,30,1,1,1,0,0,29,1.0,1.0,1.0,1.0,1.0,True,0.0,0.0
+SYM010,Transmission slipping,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,NA,NA
+SYM011,Gear shifting malfunction,30,1,0,0,0,1,29,NA,0.0,0.0,1.0,0.9666666666666668,True,30,1,1,1,0,0,29,1.0,1.0,1.0,1.0,1.0,True,1.0,1.0
+SYM012,Starting failure,30,1,0,0,0,1,29,NA,0.0,0.0,1.0,0.9666666666666668,True,30,1,0,0,0,1,29,NA,0.0,0.0,1.0,0.9666666666666667,True,0.0,0.0
+SYM013,Battery malfunction,30,1,0,0,0,1,29,NA,0.0,0.0,1.0,0.9666666666666668,True,30,1,1,1,0,0,29,1.0,1.0,1.0,1.0,1.0,True,1.0,1.0
+SYM014,Smoke,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,NA,NA
+SYM015,Burning odour,30,1,1,1,0,0,29,1.0,1.0,1.0,1.0,1.0,True,30,1,1,1,0,0,29,1.0,1.0,1.0,1.0,1.0,True,0.0,0.0
+SYM016,Fuel leakage,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,NA,NA
+SYM017,Air bag non-deployment,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False,NA,NA
+SYM018,Unintended acceleration,30,1,0,0,0,1,29,NA,0.0,0.0,1.0,0.9666666666666668,True,30,1,0,0,0,1,29,NA,0.0,0.0,1.0,0.9666666666666667,True,0.0,0.0
+SYM019,Windshield cracking,30,1,0,0,0,1,29,NA,0.0,0.0,1.0,0.9666666666666668,True,30,1,1,1,0,0,29,1.0,1.0,1.0,1.0,1.0,True,1.0,1.0
+SYM020,Camera malfunction,30,1,0,0,0,1,29,NA,0.0,0.0,1.0,0.9666666666666668,True,30,1,1,1,0,0,29,1.0,1.0,1.0,1.0,1.0,True,1.0,1.0

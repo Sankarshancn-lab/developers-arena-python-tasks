@@ -1,0 +1,72 @@
+{
+    "pipeline_version": "1.0.0",
+    "dictionary_version": "1.1.0",
+    "extraction_version": "1.0.0",
+    "created_at_utc": "2026-12-01T08:59:50.961805+00:00",
+    "analysis_scope": "EXPLORATORY_SUPPLEMENTARY",
+    "independent_holdout_validated": false,
+    "used_in_primary_risk_score": false,
+    "dictionary_patterns": 175,
+    "symptom_categories": 20,
+    "batch_size": 5000,
+    "total_complaints": 290950,
+    "eligible_complaints": 281446,
+    "excluded_complaints": 9504,
+    "complaints_with_candidate_symptoms": 44420,
+    "complaints_without_candidate_symptoms": 237026,
+    "complaints_with_affirmed_symptoms": 40075,
+    "candidate_detection_pct": 15.782779,
+    "affirmed_detection_pct": 14.238966,
+    "candidate_relationships": 48112,
+    "affirmed_relationships": 42971,
+    "total_regex_mentions": 54871,
+    "mixed_context_relationships": 923,
+    "extraction_seconds": 544.418,
+    "total_pipeline_seconds": 546.28,
+    "processing_status_counts": {
+        "PROCESSED_NO_CANDIDATE": 237026,
+        "PROCESSED_WITH_CANDIDATE": 44420,
+        "EXCLUDED_INELIGIBLE": 9504
+    },
+    "eligible_temporal_split_counts": {
+        "DEVELOPMENT": 155873,
+        "HOLDOUT": 64790,
+        "VALIDATION": 60783
+    },
+    "output_rows": {
+        "complaint_symptom_features": 290950,
+        "complaint_symptom_relationships": 48112,
+        "symptom_frequency_summary.csv": 20,
+        "symptom_context_summary.csv": 6,
+        "symptom_annual_summary.csv": 100,
+        "symptom_severity_summary.csv": 20,
+        "symptom_component_summary.csv": 420
+    },
+    "file_sha256": {
+        "data\\processed\\complaint_nlp_local.parquet": "792e21334eba94382bd80fd3acbedd0a81d0111422fd59ddaee653c155a090fb",
+        "data\\processed\\complaint_components_harmonized.parquet": "d83da6c65b918a22199e5f4cb3e97ad1e382128352015bdd872dae27b656ceae",
+        "reports\\evaluation_v110\\symptom_evaluation_report.json": "5a7db9926fe0d571a998d6d357cb4a4856bf9d2d04ed14573ed6315a4bf0da7c",
+        "data\\processed\\symptom_features_local\\complaint_symptom_features.parquet": "fac5d27609282dc8d7dd336e84a6eb1a88e3c93cb1186f8d309be6fe1cf9dca6",
+        "data\\processed\\symptom_features_local\\complaint_symptom_relationships.parquet": "0a1535087f3ae24b31510fda4cd29500892d486c0624ee4c2e3a7feffaffaf4a",
+        "src\\symptom_dictionary.py": "45c28cb4aada4e7a5a10660dd6f2d26e69cf8988234fbfe885ac6c6fcd4a247c",
+        "src\\symptom_extraction.py": "7f9975a3485e32cb1ffd1036bce3a99e3b98301443c62f4d6103425554c73be7",
+        "src\\extract_dataset_symptoms.py": "626694b13c4ab00e4c81518effc91f52923c64849e99cce9536cc865d8ae3aa2"
+    },
+    "limitations": [
+        "No independent symptom extraction validation.",
+        "Development pilot affirmed recall was 50 percent.",
+        "Development pilot contained only 30 complaints.",
+        "Undetected symptoms may still be present.",
+        "Excluded complaints are not symptom-negative cases.",
+        "Detection percentages are not true symptom prevalence.",
+        "Overlapping regex matches may inflate mention counts.",
+        "Context categories are not mutually exclusive.",
+        "Component and symptom co-occurrence does not establish a causal or direct mechanical relationship.",
+        "Duplicate narratives may influence aggregate counts.",
+        "Annual summaries use complaint receipt year.",
+        "Current snapshot does not reconstruct historical point-in-time narrative availability.",
+        "Reported symptoms are not confirmed mechanical defects.",
+        "No NLP feature is used in the primary risk score."
+    ],
+    "integrity_checks_passed": true
+}

@@ -1,0 +1,10 @@
+temporal_split,anomaly_threshold,growth_threshold,volume_anomaly_alerts,sustained_growth_alerts,emerging_cluster_alerts,safety_concentration_alerts,total_unique_alert_group_months,is_primary_configuration
+DEVELOPMENT,2.0,1.5,1608,2917,4029,600,8092,False
+DEVELOPMENT,2.0,2.0,1608,1923,4029,600,7317,False
+DEVELOPMENT,2.0,3.0,1608,925,4029,600,6608,False
+DEVELOPMENT,3.0,1.5,545,2917,4029,600,7484,False
+DEVELOPMENT,3.0,2.0,545,1923,4029,600,6585,True
+DEVELOPMENT,3.0,3.0,545,925,4029,600,5735,False
+DEVELOPMENT,4.0,1.5,238,2917,4029,600,7392,False
+DEVELOPMENT,4.0,2.0,238,1923,4029,600,6440,False
+DEVELOPMENT,4.0,3.0,238,925,4029,600,5513,False

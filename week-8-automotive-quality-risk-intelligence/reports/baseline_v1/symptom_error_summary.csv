@@ -1,0 +1,21 @@
+symptom_id,symptom_name,positive_support,false_positive,false_negative,total_binary_errors
+SYM001,Engine stalling,3,0,3,3
+SYM002,Loss of propulsion power,3,0,3,3
+SYM008,Steering difficulty,3,0,3,3
+SYM006,Braking malfunction,3,0,3,3
+SYM018,Unintended acceleration,1,0,1,1
+SYM019,Windshield cracking,1,0,1,1
+SYM011,Gear shifting malfunction,1,0,1,1
+SYM012,Starting failure,1,0,1,1
+SYM020,Camera malfunction,1,0,1,1
+SYM013,Battery malfunction,1,0,1,1
+SYM004,Excessive oil consumption,0,0,0,0
+SYM003,Engine overheating,0,0,0,0
+SYM009,Steering assist loss,1,0,0,0
+SYM010,Transmission slipping,0,0,0,0
+SYM005,Engine knocking,0,0,0,0
+SYM007,Unexpected braking,0,0,0,0
+SYM016,Fuel leakage,0,0,0,0
+SYM015,Burning odour,1,0,0,0
+SYM014,Smoke,0,0,0,0
+SYM017,Air bag non-deployment,0,0,0,0

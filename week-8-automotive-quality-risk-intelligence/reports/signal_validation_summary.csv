@@ -1,0 +1,17 @@
+temporal_split,signal,horizon_days,total_observations,complete_followup,right_censored,associated_observations,unmatched_observations,association_rate_pct
+ALL,volume_anomaly_signal,180,1425,1425,0,69,1356,4.842105
+ALL,sustained_growth_signal,180,4495,4495,0,186,4309,4.137931
+ALL,emerging_cluster_signal,180,5122,5122,0,341,4781,6.657556
+ALL,safety_concentration_signal,180,988,988,0,52,936,5.263158
+DEVELOPMENT,volume_anomaly_signal,180,545,545,0,27,518,4.954128
+DEVELOPMENT,sustained_growth_signal,180,1923,1923,0,80,1843,4.160166
+DEVELOPMENT,emerging_cluster_signal,180,4029,4029,0,232,3797,5.758253
+DEVELOPMENT,safety_concentration_signal,180,600,600,0,24,576,4.0
+VALIDATION,volume_anomaly_signal,180,427,427,0,28,399,6.557377
+VALIDATION,sustained_growth_signal,180,1297,1297,0,69,1228,5.319969
+VALIDATION,emerging_cluster_signal,180,549,549,0,58,491,10.564663
+VALIDATION,safety_concentration_signal,180,211,211,0,16,195,7.582938
+HOLDOUT,volume_anomaly_signal,180,453,453,0,14,439,3.090508
+HOLDOUT,sustained_growth_signal,180,1275,1275,0,37,1238,2.901961
+HOLDOUT,emerging_cluster_signal,180,544,544,0,51,493,9.375
+HOLDOUT,safety_concentration_signal,180,177,177,0,12,165,6.779661

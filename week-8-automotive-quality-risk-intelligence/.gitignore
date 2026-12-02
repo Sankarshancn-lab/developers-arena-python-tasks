@@ -1,0 +1,56 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files and backups
+*.tmp
+*.log
+*.bak
+*.backup
+*.swp
+
+# Operating system files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Original source datasets
+/data/raw/
+
+# Large processed analytical datasets
+/data/processed/
+
+# Submission CSV datasets - local until privacy review
+/data/raw_data.csv
+/data/cleaned_data.csv
+
+# Local annotation reference - pending content review
+/docs/symptom_annotation_reference.csv
+
+# Potentially sensitive detailed outputs
+/reports/latest_quality_investigation_queue.csv
+
+# Serialized models and features
+*.joblib
+*.pkl
+*.pickle
+*.npz
+*.parquet

@@ -1,0 +1,25 @@
+# Automatic text file detection
+* text=auto
+
+# Source code and documentation
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.csv text eol=lf
+*.html text eol=lf
+*.toml text eol=lf
+*.ini text eol=lf
+*.ipynb text eol=lf
+
+# Binary files
+*.pdf binary
+*.pptx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.zip binary
+*.parquet binary
+*.xlsx binary
+*.joblib binary
+*.npz binary

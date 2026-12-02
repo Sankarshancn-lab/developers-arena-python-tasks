@@ -1,0 +1,54 @@
+{
+    "total_complaints": 290950,
+    "eligible_narratives": 281446,
+    "vocabulary_size": 30000,
+    "unigram_features": 7366,
+    "bigram_features": 22634,
+    "maximum_features": 30000,
+    "minimum_document_frequency": 20,
+    "maximum_document_frequency": 0.85,
+    "vocabulary_fit_split": "DEVELOPMENT",
+    "ngram_range": [
+        1,
+        2
+    ],
+    "sublinear_tf": true,
+    "normalization": "l2",
+    "matrix_dtype": "float32",
+    "split_statistics": [
+        {
+            "documents": 155873,
+            "features": 30000,
+            "nonzero_values": 9057535,
+            "density_percent": 0.1936947600503829,
+            "sparsity_percent": 99.80630523994962,
+            "sparse_memory_mb": 69.6981201171875,
+            "empty_feature_rows": 0,
+            "average_nonzero_features": 58.10842801511487,
+            "split": "DEVELOPMENT"
+        },
+        {
+            "documents": 60783,
+            "features": 30000,
+            "nonzero_values": 3760455,
+            "density_percent": 0.20622295707681423,
+            "sparsity_percent": 99.79377704292318,
+            "sparse_memory_mb": 28.92186737060547,
+            "empty_feature_rows": 0,
+            "average_nonzero_features": 61.86688712304427,
+            "split": "VALIDATION"
+        },
+        {
+            "documents": 64790,
+            "features": 30000,
+            "nonzero_values": 4169082,
+            "density_percent": 0.2144920512424757,
+            "sparsity_percent": 99.78550794875753,
+            "sparse_memory_mb": 32.05472946166992,
+            "empty_feature_rows": 0,
+            "average_nonzero_features": 64.34761537274271,
+            "split": "HOLDOUT"
+        }
+    ],
+    "privacy_warning": "Vocabulary and narrative-level feature artifacts must remain local."
+}

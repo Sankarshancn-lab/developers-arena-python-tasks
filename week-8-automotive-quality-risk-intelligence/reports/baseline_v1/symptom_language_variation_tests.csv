@@ -1,0 +1,24 @@
+sentence,expected_symptom,dictionary_matches,affirmed_predictions,dictionary_hit,affirmed_hit
+the engine stalled,SYM001,SYM001,SYM001,True,True
+the vehicle stalled,SYM001,,,False,False
+the car died,SYM001,,,False,False
+the engine cuts out,SYM001,,,False,False
+the engine lost power,SYM002,SYM002,SYM002,True,True
+all propulsion power was lost,SYM002,,,False,False
+the brakes failed,SYM006,SYM006,SYM006,True,True
+the brake line failed,SYM006,,,False,False
+the brake pedal went to the floor,SYM006,SYM006,SYM006,True,True
+the steering wheel locked,SYM008,SYM008,SYM008,True,True
+the steering wheel was locked,SYM008,,,False,False
+the steering wheel was hard to turn,SYM008,SYM008,SYM008,True,True
+the transmission would not shift,SYM011,SYM011,SYM011,True,True
+the van won't shift into third gear,SYM011,,,False,False
+the car would not start,SYM012,SYM012,SYM012,True,True
+the battery died,SYM013,,,False,False
+the battery was dead,SYM013,SYM013,SYM013,True,True
+the vehicle accelerated unexpectedly,SYM018,,,False,False
+the truck accelerated while braking,SYM018,,,False,False
+the windshield cracked,SYM019,SYM019,SYM019,True,True
+a crack appeared in the windshield,SYM019,,,False,False
+the backup camera stopped working,SYM020,SYM020,SYM020,True,True
+the backup camera blacked out,SYM020,,,False,False

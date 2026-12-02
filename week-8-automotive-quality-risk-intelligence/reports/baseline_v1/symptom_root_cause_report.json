@@ -1,0 +1,30 @@
+{
+    "diagnostic_version": "1.0.0",
+    "evaluation_scope": "DEVELOPMENT_PILOT",
+    "complaints": 30,
+    "total_decisions": 600,
+    "reference_candidates": 26,
+    "direct_dictionary_hits": 2,
+    "extraction_hits": 2,
+    "dictionary_candidate_recall": 0.07692307692307693,
+    "extraction_candidate_recall": 0.07692307692307693,
+    "unsupported_dictionary_candidates": 0,
+    "unsupported_extracted_candidates": 0,
+    "reference_candidate_diagnostic_counts": {
+        "NO_DICTIONARY_OR_EXTRACTION_MATCH": 24,
+        "CORRECT_MATCH": 2
+    },
+    "controlled_probes": {
+        "total": 23,
+        "dictionary_hits": 11,
+        "affirmed_hits": 11,
+        "independent_test": false
+    },
+    "limitations": [
+        "Development-only diagnostics.",
+        "AI-assisted reference annotations.",
+        "Missing matches may reflect annotation ambiguity.",
+        "Controlled probes are not representative accuracy tests.",
+        "No independent holdout evaluation."
+    ]
+}

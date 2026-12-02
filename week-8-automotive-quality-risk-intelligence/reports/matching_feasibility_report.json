@@ -1,0 +1,91 @@
+{
+    "total_unique_complaints": 290950,
+    "total_recall_campaigns": 4547,
+    "matching_levels": [
+        {
+            "matching_level": "L1_MAKE_MODEL",
+            "eligible_complaint_relationships": 413027,
+            "eligible_recall_relationships": 36780,
+            "unique_complaint_keys": 2680,
+            "unique_recall_keys": 3596,
+            "common_matching_keys": 1452,
+            "matched_complaint_relationships": 384896,
+            "matched_unique_complaints": 271790,
+            "matched_recall_campaigns": 3315,
+            "overall_relationship_coverage_percent": 93.14,
+            "eligible_relationship_coverage_percent": 93.19,
+            "unique_complaint_coverage_percent": 93.41,
+            "recall_campaign_coverage_percent": 72.91
+        },
+        {
+            "matching_level": "L2_VEHICLE_COHORT",
+            "eligible_complaint_relationships": 412865,
+            "eligible_recall_relationships": 36740,
+            "unique_complaint_keys": 10662,
+            "unique_recall_keys": 14565,
+            "common_matching_keys": 4544,
+            "matched_complaint_relationships": 295345,
+            "matched_unique_complaints": 208917,
+            "matched_recall_campaigns": 2831,
+            "overall_relationship_coverage_percent": 71.47,
+            "eligible_relationship_coverage_percent": 71.54,
+            "unique_complaint_coverage_percent": 71.81,
+            "recall_campaign_coverage_percent": 62.26
+        },
+        {
+            "matching_level": "L3_COMPONENT_FAMILY",
+            "eligible_complaint_relationships": 371856,
+            "eligible_recall_relationships": 36720,
+            "unique_complaint_keys": 58199,
+            "unique_recall_keys": 26695,
+            "common_matching_keys": 5757,
+            "matched_complaint_relationships": 84257,
+            "matched_unique_complaints": 75480,
+            "matched_recall_campaigns": 2023,
+            "overall_relationship_coverage_percent": 20.39,
+            "eligible_relationship_coverage_percent": 22.66,
+            "unique_complaint_coverage_percent": 25.94,
+            "recall_campaign_coverage_percent": 44.49
+        },
+        {
+            "matching_level": "L4_EXACT_COMPONENT",
+            "eligible_complaint_relationships": 371856,
+            "eligible_recall_relationships": 36720,
+            "unique_complaint_keys": 75126,
+            "unique_recall_keys": 33154,
+            "common_matching_keys": 1475,
+            "matched_complaint_relationships": 13122,
+            "matched_unique_complaints": 12870,
+            "matched_recall_campaigns": 663,
+            "overall_relationship_coverage_percent": 3.18,
+            "eligible_relationship_coverage_percent": 3.53,
+            "unique_complaint_coverage_percent": 4.42,
+            "recall_campaign_coverage_percent": 14.58
+        }
+    ],
+    "temporal_feasibility": [
+        {
+            "matching_level": "L3_COMPONENT_FAMILY",
+            "matched_recall_campaigns": 2023,
+            "campaigns_with_preceding_complaints": 1268,
+            "campaigns_with_complaints_30_days_before": 1184,
+            "campaigns_with_complaints_90_days_before": 1050,
+            "campaigns_with_complaints_180_days_before": 911,
+            "median_earliest_complaint_lead_days": 366.5
+        },
+        {
+            "matching_level": "L4_EXACT_COMPONENT",
+            "matched_recall_campaigns": 663,
+            "campaigns_with_preceding_complaints": 317,
+            "campaigns_with_complaints_30_days_before": 293,
+            "campaigns_with_complaints_90_days_before": 242,
+            "campaigns_with_complaints_180_days_before": 206,
+            "median_earliest_complaint_lead_days": 274.0
+        }
+    ],
+    "vehicle_name_compatibility": {
+        "RECALL_ONLY": 2144,
+        "COMMON": 1452,
+        "COMPLAINT_ONLY": 1228
+    }
+}

@@ -1,0 +1,77 @@
+{
+    "pipeline_version": "1.0.0",
+    "created_at_utc": "2026-12-01T09:27:04.832166+00:00",
+    "input_rows": 2196860,
+    "alert_panel_rows": 2196860,
+    "input_unique_groups": 58199,
+    "total_quality_alerts": 10900,
+    "unique_alert_groups": 3121,
+    "alert_share_of_group_months_pct": 0.496163,
+    "signal_counts": {
+        "volume_anomaly_signal": 1425,
+        "sustained_growth_signal": 4495,
+        "emerging_cluster_signal": 5122,
+        "safety_concentration_signal": 988
+    },
+    "multiple_signal_alerts": 1089,
+    "statistical_trend_alerts": 10157,
+    "safety_only_alerts": 743,
+    "individual_safety_review_group_months": 24534,
+    "safety_review_without_cluster_alert": 22349,
+    "alerts_outside_monitoring_eligibility": 461,
+    "alert_complaint_relationships": 58694,
+    "alert_severe_relationships": 3321,
+    "alert_category_counts": {
+        "NO_ALERT": 2185960,
+        "EMERGING_CLUSTER": 4981,
+        "SUSTAINED_GROWTH": 3558,
+        "MULTIPLE_SIGNALS": 1089,
+        "SAFETY_CONCENTRATION": 743,
+        "VOLUME_ANOMALY": 529
+    },
+    "alerts_by_temporal_split": {
+        "DEVELOPMENT": 6585,
+        "VALIDATION": 2160,
+        "HOLDOUT": 2155
+    },
+    "thresholds": {
+        "anomaly_threshold": 3.0,
+        "anomaly_min_current": 3,
+        "anomaly_min_excess": 2.0,
+        "growth_threshold": 2.0,
+        "growth_min_recent": 6,
+        "growth_min_change": 3,
+        "growth_min_current": 2,
+        "safety_min_current_severe": 2
+    },
+    "synthetic_boundary_scenarios_passed": 8,
+    "threshold_sensitivity_configurations": 9,
+    "threshold_sensitivity_scope": "DEVELOPMENT_ONLY",
+    "thresholds_calibrated_using_recalls": false,
+    "future_complaint_features_used": false,
+    "recall_features_used": false,
+    "nlp_features_used": false,
+    "independent_prediction_validation": false,
+    "execution_seconds": 5.198,
+    "file_sha256": {
+        "data\\processed\\temporal_risk_features.parquet": "1923cebaeb4bd84b5e6a252ce15d93f831e218051dfea7ea16d4f698bf9bae18",
+        "reports\\temporal_feature_report.json": "4e33e033df2559223fe3e6c79a3fd2c7ea5ffea43e35a733a183603303319e36",
+        "data\\processed\\quality_alert_panel.parquet": "3777900dcd2336c09407bd9f759a225a6504037f7aacea89890831603d440f21",
+        "data\\processed\\quality_alert_candidates.parquet": "581f2c8c5e78c37bc213eaed02b50a05a90bbf92dfa80c374bc192a319068922",
+        "reports\\monthly_quality_alert_summary.csv": "e5fa00cb68fd0e1ff7e1b10880449831875f0386c4fa2f873d2256d3156844f0",
+        "reports\\quality_alert_signal_summary.csv": "135569280295e3096435a01706f2b751db90c6bc259738327d96986ac7676747",
+        "reports\\quality_alert_component_summary.csv": "7fa658badc3e6e7c2a7b05bef0b115920528ecf764b8c00701d3263e76a13129",
+        "reports\\quality_alert_threshold_sensitivity.csv": "53889814cc88cdbc25f1ed71d592ae978c90d2a8360ade8bbecbb60ca2112e8d",
+        "docs\\quality_alert_methodology.md": "8ecb932622958019fbd2ed1952f61ea2b932698a1c90474bbda2004068f01b95",
+        "src\\quality_alert_detection.py": "03af7cc9dc796c47a8002f5fc253deb8ab5ae7dd0e9e491560486ce3e3c64ab9"
+    },
+    "limitations": [
+        "Analyst-defined alert thresholds.",
+        "No calibrated recall probabilities.",
+        "Complaint exposure denominators unavailable.",
+        "Alert-months are not distinct defect episodes.",
+        "Reported safety outcomes are not verified.",
+        "No independent recall validation yet."
+    ],
+    "integrity_checks_passed": true
+}

@@ -1,0 +1,25 @@
+{
+    "total_records": 418884,
+    "unique_cmplid": 418884,
+    "unique_odino": 291999,
+    "vehicle_records": 413239,
+    "unique_vehicle_complaints": 290950,
+    "complaints_with_multiple_rows": 87322,
+    "maximum_rows_per_complaint": 9,
+    "field_conflicts": {
+        "MAKETXT": 0,
+        "MODELTXT": 0,
+        "YEARTXT": 0,
+        "CRASH": 0,
+        "FIRE": 0,
+        "INJURED": 0,
+        "DEATHS": 0,
+        "LDATE": 0,
+        "DATEA": 0,
+        "FAILDATE": 0
+    },
+    "repeated_component_pairs": 0,
+    "incident_after_received": 6,
+    "added_after_received": 8,
+    "added_before_received": 0
+}

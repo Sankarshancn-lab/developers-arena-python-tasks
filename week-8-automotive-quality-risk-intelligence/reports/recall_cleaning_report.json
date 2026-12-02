@@ -1,0 +1,28 @@
+{
+    "raw_records": 248685,
+    "vehicle_records_all_years": 221862,
+    "non_vehicle_records_excluded": 26823,
+    "vehicle_records_outside_study_period": 99605,
+    "study_period_vehicle_records": 122257,
+    "unique_recall_campaigns": 4547,
+    "unique_vehicle_component_relationships": 36780,
+    "repeated_relationship_rows_removed": 85477,
+    "manufacturer_relationships": 4614,
+    "campaigns_with_multiple_manufacturers": 62,
+    "recall_text_records": 4547,
+    "unknown_model_year_relationships": 40,
+    "notification_before_report_campaigns": 79,
+    "creation_before_report_campaigns": 36,
+    "campaigns_with_text_variants": {
+        "defect_description": 0,
+        "defect_consequence": 0,
+        "corrective_action": 0
+    },
+    "annual_campaign_counts": {
+        "2020": 782,
+        "2021": 988,
+        "2022": 933,
+        "2023": 894,
+        "2024": 950
+    }
+}

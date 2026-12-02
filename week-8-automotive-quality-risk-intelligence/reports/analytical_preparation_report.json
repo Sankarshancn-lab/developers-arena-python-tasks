@@ -1,0 +1,12 @@
+{
+    "unique_complaints": 290950,
+    "original_complaint_component_relationships": 413239,
+    "complaint_family_relationships": 405146,
+    "redundant_complaint_family_rows_removed": 8093,
+    "unique_recall_campaigns": 4547,
+    "original_recall_relationships": 36780,
+    "recall_family_relationships": 5233,
+    "redundant_recall_family_rows_removed": 31547,
+    "complaint_component_families": 30,
+    "recall_component_families": 27
+}

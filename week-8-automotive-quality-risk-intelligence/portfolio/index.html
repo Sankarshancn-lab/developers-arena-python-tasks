@@ -1,0 +1,296 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width,initial-scale=1">
+<title>AQRI | Analytics Portfolio</title>
+
+<style>
+* {box-sizing:border-box}
+body {
+    margin:0;
+    background:#0b1120;
+    color:#f1f5f9;
+    font-family:Arial,sans-serif;
+    line-height:1.7
+}
+main {
+    max-width:1200px;
+    margin:auto;
+    padding:30px 24px
+}
+nav {
+    position:sticky;
+    top:0;
+    background:#101b2d;
+    padding:18px 5%;
+    border-bottom:1px solid #334155
+}
+nav a {
+    color:#22d3ee;
+    margin-right:20px;
+    text-decoration:none
+}
+.hero {
+    padding:50px 35px;
+    border-radius:20px;
+    border:1px solid #334155;
+    background:linear-gradient(120deg,#142238,#103544)
+}
+h1 {
+    font-size:clamp(32px,5vw,55px);
+    line-height:1.15
+}
+h2 {font-size:28px}
+p {color:#b6c4d8}
+section {
+    margin:45px 0;
+    scroll-margin-top:90px
+}
+.grid {
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(220px,1fr));
+    gap:16px
+}
+.card,.panel {
+    background:#142238;
+    border:1px solid #334155;
+    border-radius:12px;
+    padding:22px
+}
+.card {border-top:3px solid #22d3ee}
+.value {
+    color:#22d3ee;
+    font-size:34px;
+    font-weight:bold
+}
+.charts {
+    display:grid;
+    grid-template-columns:
+    repeat(auto-fit,minmax(300px,1fr));
+    gap:18px
+}
+img {
+    width:100%;
+    border-radius:8px
+}
+.button {
+    display:inline-block;
+    padding:12px 18px;
+    background:#22d3ee;
+    color:#0b1120;
+    font-weight:bold;
+    border-radius:8px;
+    text-decoration:none;
+    margin:5px
+}
+table {
+    border-collapse:collapse;
+    width:100%
+}
+td,th {
+    padding:12px;
+    text-align:left;
+    border-bottom:1px solid #334155
+}
+th {color:#22d3ee}
+.warning {
+    background:#30281b;
+    border-left:4px solid #fbbf24;
+    padding:18px;
+    margin-top:20px
+}
+footer {
+    text-align:center;
+    padding:24px;
+    color:#94a3b8
+}
+@media(max-width:600px) {
+    .hero {padding:25px}
+    .charts {grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#">AQRI</a>
+<a href="#results">Results</a>
+<a href="#charts">Visualizations</a>
+<a href="#strategy">Strategy</a>
+</nav>
+
+<main>
+
+<div class="hero">
+    <small>AUTOMOTIVE ANALYTICS | WEEK 8 CAPSTONE</small>
+    <h1>Automotive Quality Risk Intelligence</h1>
+
+    <p>
+    Historical complaint analytics for emerging quality
+    concerns and explainable investigation prioritization.
+    </p>
+
+    <a class="button"
+    href="../reports/executive_summary.pdf">
+    Executive Summary</a>
+
+    <a class="button"
+    href="../reports/technical_report.pdf">
+    Technical Report</a>
+
+    <a class="button"
+    href="../presentation/business_presentation.pptx">
+    Presentation</a>
+</div>
+
+<section>
+<h2>Business Problem</h2>
+<div class="panel">
+<p>
+Automotive quality teams require structured methods
+to identify emerging complaint patterns and allocate
+investigation resources effectively.
+</p>
+<p>
+AQRI evaluates historical complaint patterns against
+subsequent recall report receipt.
+</p>
+</div>
+</section>
+
+<section id="results">
+<h2>Analysis at Scale</h2>
+<div class="grid"><article class="card"><div class="value">290,950</div><div>Unique vehicle complaints</div></article><article class="card"><div class="value">2.20M</div><div>Monthly group observations</div></article><article class="card"><div class="value">10,900</div><div>Quality alerts</div></article><article class="card"><div class="value">191</div><div>Matched recall campaigns</div></article><article class="card"><div class="value">125 days</div><div>Median earliest matching lead</div></article><article class="card"><div class="value">5.29%</div><div>180-day recall association</div></article><article class="card"><div class="value">25</div><div>Analytical visualizations</div></article><article class="card"><div class="value">4</div><div>Interactive dashboard sections</div></article></div>
+</section>
+
+<section>
+<h2>Analytical Methodology</h2>
+<div class="grid">
+
+<article class="panel">
+<h3>Data Engineering</h3>
+<p>Validation, deduplication and component harmonization.</p>
+</article>
+
+<article class="panel">
+<h3>Statistical Analysis</h3>
+<p>EDA, Pareto analysis, hypothesis tests and effect sizes.</p>
+</article>
+
+<article class="panel">
+<h3>Risk Intelligence</h3>
+<p>Temporal features, alert detection and explainable scores.</p>
+</article>
+
+<article class="panel">
+<h3>Validation</h3>
+<p>Retrospective recall matching and equal-budget benchmarks.</p>
+</article>
+
+</div>
+</section>
+
+<section id="charts">
+<h2>Analytical Visualizations</h2>
+<div class="charts"><article class="panel"><h3>Annual Complaint Trends</h3><a href="assets/01_annual_complaint_trend.png" target="_blank"><img src="assets/01_annual_complaint_trend.png" alt="Annual Complaint Trends"></a></article><article class="panel"><h3>Component Safety Intelligence</h3><a href="assets/05_component_severity.png" target="_blank"><img src="assets/05_component_severity.png" alt="Component Safety Intelligence"></a></article><article class="panel"><h3>Recall Association</h3><a href="assets/21_recall_horizon_association.png" target="_blank"><img src="assets/21_recall_horizon_association.png" alt="Recall Association"></a></article><article class="panel"><h3>Baseline Comparison</h3><a href="assets/24_alert_selection_baseline_comparison.png" target="_blank"><img src="assets/24_alert_selection_baseline_comparison.png" alt="Baseline Comparison"></a></article></div>
+</section>
+
+<section>
+<h2>Baseline Performance</h2>
+<div class="panel" style="overflow-x:auto">
+
+<table>
+<tr>
+<th>Method</th>
+<th>Overall</th>
+<th>2024 Holdout</th>
+<th>Campaigns</th>
+</tr>
+<tr>
+<td>Current volume</td>
+<td>4.83%</td>
+<td>5.66%</td>
+<td>156</td>
+</tr>
+<tr>
+<td>Recent volume</td>
+<td>4.93%</td>
+<td>5.20%</td>
+<td>112</td>
+</tr>
+<tr>
+<td>Proposed alerts</td>
+<td>5.29%</td>
+<td>4.78%</td>
+<td>191</td>
+</tr>
+</table>
+
+<div class="warning">
+The proposed alerts covered more campaigns overall,
+but did not outperform current-volume selection in
+the 2024 holdout association rate.
+</div>
+
+</div>
+</section>
+
+<section id="strategy">
+<h2>Business Recommendations</h2>
+<div class="grid">
+
+<article class="panel">
+<h3>Volume Benchmarks</h3>
+<p>Retain competitive simple investigation methods.</p>
+</article>
+
+<article class="panel">
+<h3>Emerging Clusters</h3>
+<p>Monitor newly developing complaint patterns.</p>
+</article>
+
+<article class="panel">
+<h3>Safety Review</h3>
+<p>Preserve independent serious-outcome investigation.</p>
+</article>
+
+<article class="panel">
+<h3>Prospective Validation</h3>
+<p>Evaluate usefulness through a controlled pilot.</p>
+</article>
+
+</div>
+</section>
+
+<section>
+<h2>Conclusion and Limitations</h2>
+<div class="panel">
+<p>
+AQRI is an interpretable historical investigation
+decision-support prototype, not a validated recall predictor.
+</p>
+<p>
+Complaint counts lack vehicle-exposure denominators.
+Recall matches do not establish identical mechanical defects.
+No operational savings or defect prevention have been
+demonstrated.
+</p>
+
+<a class="button" href="../capstone_analysis.ipynb">
+Capstone Notebook</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+AQRI | NHTSA Historical Data | The Developers Arena
+</footer>
+
+</body>
+</html>

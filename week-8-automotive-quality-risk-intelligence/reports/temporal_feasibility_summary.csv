@@ -1,0 +1,3 @@
+matching_level,matched_recall_campaigns,campaigns_with_preceding_complaints,campaigns_with_complaints_30_days_before,campaigns_with_complaints_90_days_before,campaigns_with_complaints_180_days_before,median_earliest_complaint_lead_days
+L3_COMPONENT_FAMILY,2023,1268,1184,1050,911,366.5
+L4_EXACT_COMPONENT,663,317,293,242,206,274.0

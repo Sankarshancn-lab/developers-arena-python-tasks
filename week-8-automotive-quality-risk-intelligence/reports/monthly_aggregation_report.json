@@ -1,0 +1,76 @@
+{
+    "pipeline_version": "1.0.0",
+    "created_at_utc": "2026-12-01T09:19:50.365697+00:00",
+    "study_start": "2020-01",
+    "study_end": "2024-12",
+    "study_months": 60,
+    "group_keys": [
+        "make",
+        "model",
+        "model_year",
+        "component_family"
+    ],
+    "input_relationships": 405146,
+    "input_unique_complaints": 290950,
+    "component_match_eligible_relationships": 364096,
+    "sequential_eligibility_counts": {
+        "ELIGIBLE": 363771,
+        "COMPONENT_NOT_MATCHABLE": 41050,
+        "INVALID_MAKE": 181,
+        "INVALID_MODEL_YEAR": 140,
+        "INVALID_MODEL": 4
+    },
+    "normalization_duplicates_removed": 0,
+    "eligible_relationships": 363771,
+    "eligible_unique_complaints": 268982,
+    "eligible_complaint_coverage_pct": 92.449562,
+    "vehicle_component_groups": 58199,
+    "vehicle_makes": 335,
+    "component_families": 27,
+    "observed_group_months": 233731,
+    "monthly_panel_rows": 2196860,
+    "zero_complaint_months": 1963129,
+    "zero_complaint_month_share_pct": 89.360678,
+    "median_group_complaints": 2.0,
+    "median_observation_months": 42.0,
+    "groups_with_at_least_12_observation_months": 51185,
+    "groups_with_at_least_10_complaints": 6702,
+    "panel_temporal_split_rows": {
+        "DEVELOPMENT": 979705,
+        "HOLDOUT": 656277,
+        "VALIDATION": 560878
+    },
+    "output_rows": {
+        "monthly_vehicle_component_panel.parquet": 2196860,
+        "vehicle_component_group_summary.parquet": 58199,
+        "monthly_aggregation_summary.csv": 60,
+        "vehicle_component_coverage.csv": 11
+    },
+    "alert_timing": "FIRST_DAY_AFTER_COMPLETED_MONTH",
+    "future_recall_features_used": false,
+    "nlp_features_used": false,
+    "full_period_group_summary_for_scoring": false,
+    "execution_seconds": 13.2,
+    "file_sha256": {
+        "data\\processed\\complaint_family_analytics.parquet": "b10d7727ffadb7351f824749f2be6a065119b566d93911a1a640f3b782e5b0b4",
+        "data\\processed\\monthly_vehicle_component_panel.parquet": "2e28ae674109dda2a38590babcff05a61b39379985eefe52bdd96885b2893da2",
+        "data\\processed\\vehicle_component_group_summary.parquet": "a4813496e17479220d8ad561f48d5fe9953ad3412e4785e127533e66dfacd093",
+        "reports\\monthly_aggregation_summary.csv": "f87b8e2e62db9b43334395dc8aced70b44be30717f9f6cb70e0a04d923c5620e",
+        "reports\\vehicle_component_coverage.csv": "d4d15be86e2967a5348af796c9c0abc42d18487dc47245a78f0d931bee809b72",
+        "docs\\temporal_analysis_methodology.md": "52f8e34f1acdc87c1a0a5dc7201be8c921c199aa2fa0cd7ee6766bab22ed761a",
+        "src\\monthly_complaint_aggregation.py": "1e5e277e5ed992968c5fd6658a0039b15933b6c3bde1df8ae3b801309eebcf12"
+    },
+    "limitations": [
+        "Complaint counts are not vehicle failure rates.",
+        "Component memberships may overlap.",
+        "Zero months indicate no observed reports.",
+        "Observation starts at first reported complaint.",
+        "Historical data is left-truncated at 2020.",
+        "Availability dates are retrospective proxies.",
+        "Source revisions may affect historical values.",
+        "Full-period group summaries are descriptive only.",
+        "Temporal partitions are not independent blind tests.",
+        "Risk thresholds are not established by this module."
+    ],
+    "integrity_checks_passed": true
+}

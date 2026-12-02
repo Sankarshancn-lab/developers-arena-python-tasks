@@ -1,0 +1,4 @@
+temporal_split,total_complaints,eligible_narratives,masked_narratives,median_cleaned_words,nlp_eligibility_percent
+DEVELOPMENT,160730,155873,6452,79.0,96.98
+HOLDOUT,67445,64790,337,86.0,96.06
+VALIDATION,62775,60783,793,84.0,96.83

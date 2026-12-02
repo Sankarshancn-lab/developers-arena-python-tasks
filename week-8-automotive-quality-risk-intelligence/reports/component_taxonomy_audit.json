@@ -1,0 +1,28 @@
+{
+    "source_summaries": {
+        "complaints": {
+            "total_relationship_records": 413239,
+            "missing_component_records": 0,
+            "unique_component_labels": 673,
+            "unique_component_roots": 51
+        },
+        "recalls": {
+            "total_relationship_records": 36780,
+            "missing_component_records": 0,
+            "unique_component_labels": 510,
+            "unique_component_roots": 40
+        },
+        "investigations": {
+            "total_relationship_records": 51920,
+            "missing_component_records": 1283,
+            "unique_component_labels": 428,
+            "unique_component_roots": 43
+        }
+    },
+    "total_distinct_component_labels": 767,
+    "exact_complaint_recall_labels": 449,
+    "exact_complaint_investigation_labels": 378,
+    "common_labels_all_sources": 310,
+    "complaint_relationships_with_exact_recall_label": 406719,
+    "exact_terminology_coverage_percent": 98.42
+}

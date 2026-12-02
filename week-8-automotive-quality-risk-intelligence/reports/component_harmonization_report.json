@@ -1,0 +1,75 @@
+{
+    "complaints": {
+        "relationship_records": 413239,
+        "component_families": 30,
+        "mapping_status_counts": {
+            "MAPPED": 372319,
+            "UNKNOWN_COMPONENT": 40920
+        },
+        "eligible_relationships": 372188,
+        "eligibility_coverage_percent": 90.07,
+        "unmapped_roots": []
+    },
+    "recalls": {
+        "relationship_records": 36780,
+        "component_families": 27,
+        "mapping_status_counts": {
+            "MAPPED": 36760,
+            "UNKNOWN_COMPONENT": 20
+        },
+        "eligible_relationships": 36760,
+        "eligibility_coverage_percent": 99.95,
+        "unmapped_roots": []
+    },
+    "investigations": {
+        "relationship_records": 51920,
+        "component_families": 28,
+        "mapping_status_counts": {
+            "MAPPED": 50270,
+            "MISSING_COMPONENT": 1283,
+            "UNKNOWN_COMPONENT": 367
+        },
+        "eligible_relationships": 50270,
+        "eligibility_coverage_percent": 96.82,
+        "unmapped_roots": []
+    },
+    "cross_dataset": {
+        "eligible_complaint_families": 27,
+        "eligible_recall_families": 26,
+        "common_eligible_families": 26,
+        "compatible_complaint_relationships": 372151,
+        "family_compatibility_percent": 90.06,
+        "common_families": [
+            "ADAPTIVE EQUIPMENT",
+            "AIR BAGS",
+            "BACK OVER PREVENTION",
+            "BRAKING SYSTEM",
+            "CHILD RESTRAINT",
+            "COMMUNICATION",
+            "ELECTRICAL SYSTEM",
+            "ENGINE",
+            "EQUIPMENT",
+            "EXTERIOR LIGHTING",
+            "FORWARD COLLISION AVOIDANCE",
+            "FUEL AND PROPULSION",
+            "LANE DEPARTURE",
+            "LATCHES AND LOCKS",
+            "POWERTRAIN",
+            "SEAT BELTS",
+            "SEATS",
+            "STABILITY AND TRACTION CONTROL",
+            "STEERING",
+            "STRUCTURE",
+            "SUSPENSION",
+            "TIRES",
+            "TRAILER HITCHES",
+            "VEHICLE SPEED CONTROL",
+            "VISIBILITY",
+            "WHEELS"
+        ],
+        "complaint_only_families": [
+            "INTERIOR LIGHTING"
+        ],
+        "recall_only_families": []
+    }
+}

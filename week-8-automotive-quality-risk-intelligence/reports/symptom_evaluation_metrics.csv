@@ -1,0 +1,21 @@
+symptom_id,symptom_name,decisions,positive_support,predicted_positive,true_positive,false_positive,false_negative,true_negative,precision,recall,f1_score,specificity,accuracy,supported_category
+SYM001,Engine stalling,30,3,0,0,0,3,27,NA,0.0,0.0,1.0,0.9,True
+SYM002,Loss of propulsion power,30,3,0,0,0,3,27,NA,0.0,0.0,1.0,0.9,True
+SYM003,Engine overheating,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False
+SYM004,Excessive oil consumption,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False
+SYM005,Engine knocking,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False
+SYM006,Braking malfunction,30,3,0,0,0,3,27,NA,0.0,0.0,1.0,0.9,True
+SYM007,Unexpected braking,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False
+SYM008,Steering difficulty,30,3,0,0,0,3,27,NA,0.0,0.0,1.0,0.9,True
+SYM009,Steering assist loss,30,1,1,1,0,0,29,1.0,1.0,1.0,1.0,1.0,True
+SYM010,Transmission slipping,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False
+SYM011,Gear shifting malfunction,30,1,0,0,0,1,29,NA,0.0,0.0,1.0,0.9666666666666667,True
+SYM012,Starting failure,30,1,0,0,0,1,29,NA,0.0,0.0,1.0,0.9666666666666667,True
+SYM013,Battery malfunction,30,1,0,0,0,1,29,NA,0.0,0.0,1.0,0.9666666666666667,True
+SYM014,Smoke,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False
+SYM015,Burning odour,30,1,1,1,0,0,29,1.0,1.0,1.0,1.0,1.0,True
+SYM016,Fuel leakage,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False
+SYM017,Air bag non-deployment,30,0,0,0,0,0,30,NA,NA,NA,1.0,1.0,False
+SYM018,Unintended acceleration,30,1,0,0,0,1,29,NA,0.0,0.0,1.0,0.9666666666666667,True
+SYM019,Windshield cracking,30,1,0,0,0,1,29,NA,0.0,0.0,1.0,0.9666666666666667,True
+SYM020,Camera malfunction,30,1,0,0,0,1,29,NA,0.0,0.0,1.0,0.9666666666666667,True

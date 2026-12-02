@@ -1,0 +1,6 @@
+context_code,decisions,positive_support,predicted_positive,true_positive,false_positive,false_negative,true_negative,precision,recall,f1_score,specificity,accuracy
+A,600,20,10,10,0,10,580,1.0,0.5,0.6666666666666666,1.0,0.9833333333333333
+N,600,0,0,0,0,0,600,NA,NA,NA,1.0,1.0
+U,600,0,0,0,0,0,600,NA,NA,NA,1.0,1.0
+H,600,1,0,0,0,1,599,NA,0.0,0.0,1.0,0.9983333333333333
+M,600,5,0,0,0,5,595,NA,0.0,0.0,1.0,0.9916666666666667

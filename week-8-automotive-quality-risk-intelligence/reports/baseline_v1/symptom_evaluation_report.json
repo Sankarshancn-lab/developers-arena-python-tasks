@@ -1,0 +1,87 @@
+{
+    "evaluation_version": "1.0.0",
+    "evaluation_type": "PRELIMINARY_DEVELOPMENT_PILOT",
+    "independent_ground_truth": false,
+    "frozen_inputs_verified": true,
+    "freeze_report_sha256": "e93e3f7f5b9770ce8b158efd4ed5c2fa482203076a357a9974288b31f7cd69a1",
+    "pilot_complaints": 30,
+    "symptom_categories": 20,
+    "supported_categories": 12,
+    "unsupported_categories": 8,
+    "primary_positive_definition": "Any affirmed symptom context",
+    "micro_metrics": {
+        "decisions": 600,
+        "positive_support": 20,
+        "predicted_positive": 2,
+        "true_positive": 2,
+        "false_positive": 0,
+        "false_negative": 18,
+        "true_negative": 580,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1_score": 0.18181818181818182,
+        "specificity": 1.0,
+        "accuracy": 0.97
+    },
+    "macro_supported_categories": {
+        "precision": {
+            "value": 1.0,
+            "defined_categories": 2
+        },
+        "recall": {
+            "value": 0.16666666666666666,
+            "defined_categories": 12
+        },
+        "f1_score": {
+            "value": 0.16666666666666666,
+            "defined_categories": 12
+        }
+    },
+    "macro_all_defined_categories": {
+        "precision": {
+            "value": 1.0,
+            "defined_categories": 2
+        },
+        "recall": {
+            "value": 0.16666666666666666,
+            "defined_categories": 12
+        },
+        "f1_score": {
+            "value": 0.16666666666666666,
+            "defined_categories": 12
+        }
+    },
+    "candidate_detection_metrics": {
+        "decisions": 600,
+        "positive_support": 26,
+        "predicted_positive": 2,
+        "true_positive": 2,
+        "false_positive": 0,
+        "false_negative": 24,
+        "true_negative": 574,
+        "precision": 1.0,
+        "recall": 0.07692307692307693,
+        "f1_score": 0.14285714285714285,
+        "specificity": 1.0,
+        "accuracy": 0.96
+    },
+    "complaint_exact_binary_match_rate": 0.6,
+    "exact_context_match_rate_all_decisions": 0.96,
+    "exact_context_match_rate_relevant_decisions": 0.07692307692307693,
+    "context_relevant_decisions": 26,
+    "binary_error_count": 18,
+    "context_error_count": 24,
+    "all_nonpositive_baseline_accuracy": 0.9666666666666667,
+    "undefined_metric_policy": "Undefined metrics are represented as null in JSON and NA in CSV. Macro averages exclude undefined values and report their contributing category counts.",
+    "limitations": [
+        "Only 30 development complaints.",
+        "AI-assisted reference annotations.",
+        "No independent second annotator.",
+        "No independent holdout evaluation.",
+        "Only 20 affirmed symptom decisions.",
+        "Eight categories have no positive support.",
+        "No negated or uncertain reference examples.",
+        "Decisions within complaints are dependent.",
+        "Reported symptoms are not confirmed defects."
+    ]
+}

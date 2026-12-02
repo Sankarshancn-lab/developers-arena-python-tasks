@@ -1,0 +1,14 @@
+{
+    "raw_records": 216204,
+    "cleaned_records": 213448,
+    "exact_duplicates_removed": 2756,
+    "unique_document_campaign_ids": 3583,
+    "unique_document_names": 21635,
+    "document_content_records": 21639,
+    "document_vehicle_relationships": 213404,
+    "document_summary_conflicts": 4,
+    "exact_campaign_matches": 0,
+    "unique_prefix_match_candidates": 3244,
+    "ambiguous_recall_prefixes": 0,
+    "missing_model_year_records": 2191
+}

@@ -1,0 +1,124 @@
+SYM001 | Engine stalling
+  \bengine\s+(?:suddenly\s+)?stall(?:ed|s|ing)?\b
+  \bengine\s+(?:suddenly\s+)?shut(?:s)?\s+off\b
+  \bengine\s+(?:suddenly\s+)?died\b
+  \bengine\s+cut\s+out\b
+
+SYM002 | Loss of propulsion power
+  \bloss\s+of\s+(?:engine\s+)?power\b(?!\s+steering\b)
+  \blost\s+(?:engine\s+)?power\b(?!\s+steering\b)
+  \bengine\s+power\s+(?:was\s+)?reduced\b
+  \bloss\s+of\s+propulsion\b
+  \bunable\s+to\s+accelerate\b
+
+SYM003 | Engine overheating
+  \bengine\s+(?:was\s+)?overheat(?:ed|s|ing)?\b
+  \bengine\s+temperature\s+(?:was\s+)?too\s+high\b
+  \bengine\s+overheating\b
+
+SYM004 | Excessive oil consumption
+  \bexcessive\s+oil\s+consumption\b
+  \bhigh\s+oil\s+consumption\b
+  \bburning\s+(?:excessive|too\s+much)\s+oil\b
+  \bconsum(?:es|ed|ing)\s+too\s+much\s+oil\b
+
+SYM005 | Engine knocking
+  \bengine\s+(?:(?:was|is|has been|had been)\s+)?knock(?:ed|s|ing)?\b
+  \bknocking\s+(?:noise|sound)\s+from\s+(?:the\s+)?engine\b
+  \bengine\s+(?:(?:was|is|has been|had been)\s+)?(?:made|makes|making)\s+(?:a\s+)?knocking\b
+
+SYM006 | Braking malfunction
+  \bbrake\s+failure\b
+  \bbrakes?\s+failed\b
+  \bloss\s+of\s+braking\b
+  \bbrakes?\s+(?:did|do|would)\s+not\s+work\b
+  \bbrake\s+pedal\s+(?:went|goes|going)\s+to\s+(?:the\s+)?floor\b
+  \bbrake\s+pedal\s+(?:was|is|became)\s+hard\b
+
+SYM007 | Unexpected braking
+  \bphantom\s+braking\b
+  \bunintended\s+braking\b
+  \bunexpected\s+braking\b
+  \bbraked\s+(?:for\s+)?no\s+reason\b
+  \bbrakes?\s+(?:were\s+)?applied\s+unexpectedly\b
+
+SYM008 | Steering difficulty
+  \bsteering\s+wheel\s+locked\b
+  \bsteering\s+(?:was|is|became)\s+difficult\b
+  \bdifficult\s+to\s+steer\b
+  \bunable\s+to\s+steer\b
+  \bsteering\s+wheel\s+(?:was|is)\s+hard\s+to\s+turn\b
+
+SYM009 | Steering assist loss
+  \bloss\s+of\s+power\s+steering\b
+  \blost\s+power\s+steering\b
+  \bpower\s+steering\s+fail(?:ed|ure)\b
+  \bloss\s+of\s+steering\s+assist\b
+  \bsteering\s+assist\s+fail(?:ed|ure)\b
+
+SYM010 | Transmission slipping
+  \btransmission\s+slip(?:s|ped|ping)?\b
+  \bslipping\s+transmission\b
+  \btransmission\s+(?:was|is)\s+slipping\b
+
+SYM011 | Gear shifting malfunction
+  \bunable\s+to\s+shift\b
+  \bdifficulty\s+shifting\b
+  \btransmission\s+(?:would|does|did)\s+not\s+shift\b
+  \bgear\s+shift(?:ing)?\s+(?:failure|malfunction)\b
+  \bstuck\s+in\s+gear\b
+
+SYM012 | Starting failure
+  \b(?:vehicle|car|engine)\s+(?:would|could|did|does|will|can)\s+not\s+start\b
+  \bengine\s+failed\s+to\s+start\b
+  \bunable\s+to\s+start\s+(?:the\s+)?(?:vehicle|car|engine)\b
+  \bno[-\s]+start\s+condition\b
+
+SYM013 | Battery malfunction
+  \bbattery\s+fail(?:ed|ure)\b
+  \bdead\s+battery\b
+  \bbattery\s+(?:was|is|went)\s+dead\b
+  \bbattery\s+(?:would|does|did|will)\s+not\s+(?:hold\s+a\s+charge|charge)\b
+
+SYM014 | Smoke
+  \bsmoke\s+(?:was\s+)?coming\s+from\b
+  \bsmoke\s+(?:came|coming)\s+out\b
+  \b(?:saw|noticed|observed)\s+smoke\b
+  \b(?:engine|vehicle|car)\s+(?:was\s+)?smoking\b
+  \bsmoke\s+from\s+(?:the\s+)?(?:engine|dashboard|hood|vehicle)\b
+
+SYM015 | Burning odour
+  \bburning\s+(?:smell|odor|odour)\b
+  \bsmell\s+of\s+burning\b
+  \bsmelled\s+(?:something\s+)?burning\b
+  \bsmells?\s+like\s+(?:something\s+)?burning\b
+
+SYM016 | Fuel leakage
+  \b(?:fuel|gasoline)\s+leak(?:s|ed|ing|age)?\b
+  \bleak(?:s|ed|ing|age)?\s+(?:of\s+)?(?:fuel|gasoline)\b
+  \b(?:fuel|gasoline)\s+(?:was|is)\s+leaking\b
+
+SYM017 | Air bag non-deployment
+  \bair\s*bags?\s+(?:did|do|would|does)\s+not\s+deploy\b
+  \bair\s*bags?\s+failed\s+to\s+deploy\b
+  \bair\s*bag\s+non[-\s]?deployment\b
+  \bair\s*bags?\s+never\s+deployed\b
+  \bair\s*bags?\s+were\s+not\s+deployed\b
+
+SYM018 | Unintended acceleration
+  \bunintended\s+acceleration\b
+  \buncommanded\s+acceleration\b
+  \baccelerated\s+(?:on\s+)?its\s+own\b
+  \baccelerated\s+without\s+(?:pressing|touching)\s+(?:the\s+)?(?:gas|accelerator)\b
+
+SYM019 | Windshield cracking
+  \bwindshield\s+(?:was\s+)?crack(?:ed|s|ing)?\b
+  \bcrack(?:s)?\s+in\s+(?:the\s+)?windshield\b
+  \bcracked\s+windshield\b
+  \bwindshield\s+developed\s+(?:a\s+)?crack\b
+
+SYM020 | Camera malfunction
+  \b(?:rear|backup|back[-\s]up|rearview)\s+camera\s+fail(?:ed|ure)\b
+  \b(?:rear|backup|back[-\s]up|rearview)\s+camera\s+(?:does|did|would)\s+not\s+work\b
+  \b(?:rear|backup|back[-\s]up|rearview)\s+camera\s+malfunction\b
+  \b(?:rear|backup|back[-\s]up|rearview)\s+camera\s+stopped\s+working\b

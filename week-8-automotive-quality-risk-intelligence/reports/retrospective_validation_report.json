@@ -1,0 +1,81 @@
+{
+    "pipeline_version": "1.0.0",
+    "created_at_utc": "2026-12-01T11:32:14.717484+00:00",
+    "total_alerts": 10900,
+    "unique_alert_groups": 3121,
+    "total_alert_episodes": 6591,
+    "primary_horizon_days": 180,
+    "evaluation_horizons_days": [
+        30,
+        90,
+        180,
+        365
+    ],
+    "outcome_cutoff": "2025-12-31",
+    "primary_matching_keys": [
+        "make",
+        "model",
+        "model_year",
+        "component_family"
+    ],
+    "secondary_matching_keys": [
+        "make",
+        "model",
+        "model_year"
+    ],
+    "primary_180_day_metrics": {
+        "total_observations": 10900,
+        "complete_followup": 10900,
+        "right_censored": 0,
+        "associated_observations": 577,
+        "unmatched_observations": 10323,
+        "association_rate_pct": 5.293578
+    },
+    "primary_180_day_unique_campaigns": 191,
+    "primary_180_day_alert_campaign_pairs": 682,
+    "alerts_with_previous_matched_recall": 5197,
+    "alerts_with_same_day_recall": 3,
+    "primary_episode_metrics": {
+        "total_observations": 6591,
+        "complete_followup": 6591,
+        "right_censored": 0,
+        "associated_observations": 323,
+        "unmatched_observations": 6268,
+        "association_rate_pct": 4.900622
+    },
+    "primary_365_day_censored_alerts": 169,
+    "frozen_risk_scores_modified": false,
+    "thresholds_recalibrated": false,
+    "weights_recalibrated": false,
+    "machine_learning_models_trained": false,
+    "execution_seconds": 1.442,
+    "file_sha256": {
+        "data/processed/quality_risk_scores.parquet": "8f3dd2668937bb1f893b34914fa2a1616c5e882c3fdcc064db274352a9012eaf",
+        "data/processed/recall_validation_campaigns.parquet": "0644da518dd741f895c3b0a10f404e64350f9a7e18453bb7842dcbbaf3ff7b30",
+        "data/processed/recall_validation_relationships.parquet": "b4d9e54b279703325c95844e5a161e6fb625d236e329905b4908415479c6416f",
+        "data/processed/recall_validation_vehicle_cohorts.parquet": "fac54e74c70d2e2806d40324be3798ecd8239d17e23d435c01490e2a1e52f2cc",
+        "reports/recall_validation_preparation_report.json": "9f186af7b15f3ad72dd5bd40b23b2c754506fb295c28b8e0c65486fb646e6949",
+        "data/processed/alert_recall_matches.parquet": "a00542b5e7d18db53000e36316decc6faeb4cace78c9761d59f57cfec98ab603",
+        "data/processed/alert_validation_results.parquet": "2dacd253eabe49bd0b9210b75b9c4886e2906c859746439ad74058b874a7a81f",
+        "data/processed/alert_episodes.parquet": "15a25b3c492f250d18122259b9d66e615ed77287d0c7371a6013b522442d8ed3",
+        "reports/recall_horizon_metrics.csv": "aebeecfe37c93b99be97e79dea2730557a170778bf2f52b3a46ee85aeaff8b7d",
+        "reports/recall_campaign_coverage.csv": "44e73ab037d97996beb94d6f7ac6b219f0208eb610f859004edd518ccaa50a91",
+        "reports/recall_lead_time_summary.csv": "599ed0cea4be0e0dfe77dc0371db097fdf6d8d27232bcfa83665b4389f071052",
+        "reports/priority_validation_summary.csv": "843529bd944a4025a69d2087038b2ce3f957010de6ced5da3b026fb4c824f640",
+        "reports/signal_validation_summary.csv": "f1469b303bd5b0113ae1f3e7a8d569b74e9d5d0638c73943c137e98a352b3207",
+        "reports/recall_episode_validation_summary.csv": "4837b910d89cb809b9de8906eda75143fe4cd330e4253f31f1ee6908ce4093ea",
+        "reports/previous_recall_history_summary.csv": "376429a3ff1b52a4b0364f59d768436d5adc198b8eba56a68eb02a56bee5c2aa",
+        "docs/retrospective_validation_methodology.md": "1cc3da65b3d94a08eb78b79aa2b193d92237fd3796b467b38930e5605a2590db",
+        "src/retrospective_recall_validation.py": "0c2d7b0a3d1918e3c6280f157cc742fa70c23d92fd6dd7e308bff43d5912a2a7"
+    },
+    "limitations": [
+        "Matching does not establish identical defects.",
+        "No prospective prediction validation.",
+        "Recall report receipt is not first discovery.",
+        "Unmatched alerts are not confirmed false positives.",
+        "Historical recall context begins in 2010.",
+        "Source revisions remain possible.",
+        "Repeated observations may be dependent."
+    ],
+    "integrity_checks_passed": true
+}

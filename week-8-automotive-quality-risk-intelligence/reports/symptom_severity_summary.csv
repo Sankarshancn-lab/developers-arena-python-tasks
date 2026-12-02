@@ -1,0 +1,21 @@
+symptom_id,symptom_name,affirmed_known_severity,reported_severe_complaints,reported_nonsevere_complaints,reported_severe_share_pct
+SYM001,Engine stalling,9748,363,9385,3.723841
+SYM002,Loss of propulsion power,3090,81,3009,2.621359
+SYM003,Engine overheating,913,25,888,2.738226
+SYM004,Excessive oil consumption,795,11,784,1.383648
+SYM005,Engine knocking,532,9,523,1.691729
+SYM006,Braking malfunction,2414,471,1943,19.511185
+SYM007,Unexpected braking,1178,24,1154,2.037351
+SYM008,Steering difficulty,2165,176,1989,8.12933
+SYM009,Steering assist loss,3573,100,3473,2.798769
+SYM010,Transmission slipping,833,20,813,2.40096
+SYM011,Gear shifting malfunction,1189,24,1165,2.018503
+SYM012,Starting failure,3696,96,3600,2.597403
+SYM013,Battery malfunction,1454,31,1423,2.13205
+SYM014,Smoke,2723,1084,1639,39.809034
+SYM015,Burning odour,1378,332,1046,24.092888
+SYM016,Fuel leakage,1337,36,1301,2.692595
+SYM017,Air bag non-deployment,2853,2594,259,90.921837
+SYM018,Unintended acceleration,730,417,313,57.123288
+SYM019,Windshield cracking,1975,22,1953,1.113924
+SYM020,Camera malfunction,395,12,383,3.037975

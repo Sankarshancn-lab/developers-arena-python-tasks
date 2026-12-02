@@ -1,0 +1,35 @@
+{
+    "total_records": 248685,
+    "unique_record_ids": 248685,
+    "unique_campaigns": 15432,
+    "vehicle_records": 221862,
+    "vehicle_campaigns": 13783,
+    "study_period_records": 122257,
+    "study_period_campaigns": 4547,
+    "campaign_field_conflicts": {
+        "MFGNAME": 0,
+        "MFGTXT": 62,
+        "report_received_date": 0,
+        "notification_date": 0,
+        "record_creation_date": 0,
+        "potential_units": 0,
+        "INFLUENCED_BY": 0,
+        "DO_NOT_DRIVE": 0,
+        "PARK_OUTSIDE": 0
+    },
+    "full_history_report_date_conflicts": 0,
+    "repeated_relationships": 85477,
+    "missing_potential_units": 0,
+    "zero_potential_units": 0,
+    "fractional_potential_units": 0,
+    "notification_before_report": 434,
+    "creation_before_report": 604,
+    "invalid_notification_dates": 0,
+    "annual_campaign_counts": {
+        "2020": 782,
+        "2021": 988,
+        "2022": 933,
+        "2023": 894,
+        "2024": 950
+    }
+}

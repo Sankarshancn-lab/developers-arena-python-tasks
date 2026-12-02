@@ -1,0 +1,103 @@
+{
+    "pipeline_version": "1.0.0",
+    "created_at_utc": "2026-12-01T10:02:51.848716+00:00",
+    "scored_alerts": 10900,
+    "unique_alert_groups": 3121,
+    "primary_weights": {
+        "current_volume": 20,
+        "recent_volume": 15,
+        "anomaly": 20,
+        "growth": 15,
+        "severity": 25,
+        "multiple_signals": 5
+    },
+    "weight_scenarios": {
+        "PRIMARY": {
+            "current_volume": 20,
+            "recent_volume": 15,
+            "anomaly": 20,
+            "growth": 15,
+            "severity": 25,
+            "multiple_signals": 5
+        },
+        "SAFETY_FOCUSED": {
+            "current_volume": 15,
+            "recent_volume": 10,
+            "anomaly": 15,
+            "growth": 10,
+            "severity": 45,
+            "multiple_signals": 5
+        },
+        "TREND_FOCUSED": {
+            "current_volume": 15,
+            "recent_volume": 15,
+            "anomaly": 30,
+            "growth": 25,
+            "severity": 10,
+            "multiple_signals": 5
+        }
+    },
+    "normalization_anchors": {
+        "current_complaints": 15,
+        "recent_3m_complaints": 30,
+        "anomaly_score": 6,
+        "growth_ratio": 4,
+        "current_severe_complaints": 3,
+        "recent_3m_severe_complaints": 6
+    },
+    "mean_priority_score": 26.126653410638326,
+    "median_priority_score": 23.851509928703308,
+    "minimum_priority_score": 6.5,
+    "maximum_priority_score": 97.83333333333333,
+    "priority_distribution": {
+        "P4_WATCHLIST": 9345,
+        "P3_MODERATE_PRIORITY": 1279,
+        "P2_HIGH_PRIORITY": 251,
+        "P1_CRITICAL_REVIEW": 25
+    },
+    "review_route_distribution": {
+        "STANDARD_QUALITY_REVIEW": 8715,
+        "REPORTED_INJURY_REVIEW": 859,
+        "INDIVIDUAL_SAFETY_REVIEW": 847,
+        "SAFETY_CLUSTER_REVIEW": 446,
+        "REPORTED_FATALITY_REVIEW": 33
+    },
+    "safety_review_alerts": 2185,
+    "complete_scoring_evidence_alerts": 5958,
+    "incomplete_scoring_evidence_alerts": 4942,
+    "priority_sensitive_to_missing_evidence": 3025,
+    "mean_available_score_weight_pct": 88.73302752293579,
+    "prefix_invariance_rows_verified": 8745,
+    "weight_sensitivity_scenarios": 3,
+    "weight_sensitivity_scope": "DEVELOPMENT_ONLY",
+    "latest_queue_month": "2024-12",
+    "latest_queue_alerts": 169,
+    "score_calibrated_using_recall_outcomes": false,
+    "recall_probability": false,
+    "future_complaint_features_used": false,
+    "recall_features_used": false,
+    "nlp_features_used": false,
+    "execution_seconds": 1.076,
+    "file_sha256": {
+        "data\\processed\\quality_alert_candidates.parquet": "581f2c8c5e78c37bc213eaed02b50a05a90bbf92dfa80c374bc192a319068922",
+        "reports\\quality_alert_detection_report.json": "68a4371b16d9d5e802d01d522205a5c89ce7d3b0c1e74b233f7a74f6c32b7435",
+        "data\\processed\\quality_risk_scores.parquet": "8f3dd2668937bb1f893b34914fa2a1616c5e882c3fdcc064db274352a9012eaf",
+        "reports\\monthly_risk_priority_summary.csv": "cd217bdb00420c75242f9ecbfdeaecd7d4e5d81b46c4b3cdec6c1e82f04f612f",
+        "reports\\component_risk_priority_summary.csv": "367ffca8336fa44ab6d92e3ee68000208410d08d0f5629c87de758d36dfdc3e7",
+        "reports\\risk_priority_distribution.csv": "bb9137f5f79086070ffdfbc8c44d188c408058590ae95eca0dc4e91cd85a6b59",
+        "reports\\risk_score_weight_sensitivity.csv": "35a29730ae8f3f6fec919fbfbf02fc5d5de8ae1f8211c653760564bf50752fe0",
+        "reports\\latest_quality_investigation_queue.csv": "4d9423dbb4e73b4d82307f862b6f8edcc7937c9049aae20e85af5dd3cd8cb130",
+        "docs\\quality_risk_scoring_methodology.md": "cd01003b0bd3dac328cf646f191d900ccf82413a8a1c8019e7be0474a3d38b6e",
+        "src\\quality_risk_scoring.py": "fcbedc66ef8a7fc638f198ea3c1829e6dc3aa964691965f1c715b94eae839ae4"
+    },
+    "limitations": [
+        "Subjective weights and normalization anchors.",
+        "Not a calibrated recall probability.",
+        "Correlated scoring dimensions.",
+        "Incomplete evidence for low-history groups.",
+        "No vehicle exposure denominators.",
+        "Reported outcomes are not verified.",
+        "Individual safety reviews outside cluster alerts remain in the full alert panel."
+    ],
+    "integrity_checks_passed": true
+}

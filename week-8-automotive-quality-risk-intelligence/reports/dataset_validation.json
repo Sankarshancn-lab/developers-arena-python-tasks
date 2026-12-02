@@ -1,0 +1,62 @@
+[
+    {
+        "dataset": "complaints",
+        "filename": "COMPLAINTS_RECEIVED_2020-2024.txt",
+        "expected_columns": 51,
+        "parsed_records": 418884,
+        "matching_width_records": 418884,
+        "unexpected_width_records": 0,
+        "column_distribution": {
+            "51": 418884
+        },
+        "problem_record_locations": [],
+        "scan_completed": true
+    },
+    {
+        "dataset": "recalls",
+        "filename": "FLAT_RCL_POST_2010.txt",
+        "expected_columns": 29,
+        "parsed_records": 248685,
+        "matching_width_records": 248685,
+        "unexpected_width_records": 0,
+        "column_distribution": {
+            "29": 248685
+        },
+        "problem_record_locations": [],
+        "scan_completed": true
+    },
+    {
+        "dataset": "investigations",
+        "filename": "FLAT_INV.txt",
+        "expected_columns": 11,
+        "parsed_records": 154505,
+        "matching_width_records": 154505,
+        "unexpected_width_records": 0,
+        "column_distribution": {
+            "11": 154505
+        },
+        "problem_record_locations": [],
+        "scan_completed": true
+    },
+    {
+        "dataset": "recall_documents",
+        "filename": "RCL_FROM_2020_2024.csv",
+        "expected_columns": 6,
+        "parsed_records": 216204,
+        "matching_width_records": 216204,
+        "unexpected_width_records": 0,
+        "column_distribution": {
+            "6": 216204
+        },
+        "problem_record_locations": [],
+        "scan_completed": true,
+        "header": [
+            "NHTSA ID",
+            "DOCUMENT NAME",
+            "MAKE",
+            "MODEL",
+            "MODEL YEAR",
+            "SUMMARY"
+        ]
+    }
+]

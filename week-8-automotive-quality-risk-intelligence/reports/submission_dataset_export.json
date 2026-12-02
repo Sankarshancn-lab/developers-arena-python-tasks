@@ -1,0 +1,89 @@
+{
+    "project": "Automotive Quality Risk Intelligence",
+    "source": "National Highway Traffic Safety Administration",
+    "study_period": {
+        "start": "2020-01-01",
+        "end": "2024-12-31"
+    },
+    "source_summary": {
+        "total_source_records": 418884,
+        "vehicle_records": 413239,
+        "excluded_non_vehicle_records": 5645,
+        "product_type_counts": {
+            "V": 413239,
+            "C": 851,
+            "E": 1696,
+            "T": 3091,
+            "": 7
+        },
+        "source_column_count": 51,
+        "product_type_column_index": 45
+    },
+    "raw_export": {
+        "filename": "data/raw_data.csv",
+        "rows": 413239,
+        "column_count": 13,
+        "columns": [
+            "ODINO",
+            "MAKETXT",
+            "MODELTXT",
+            "YEARTXT",
+            "CRASH",
+            "FAILDATE",
+            "FIRE",
+            "INJURED",
+            "DEATHS",
+            "COMPDESC",
+            "DATEA",
+            "LDATE",
+            "PROD_TYPE"
+        ],
+        "size_mib": 32.97,
+        "description": "Column-selected original vehicle complaint records. Repeated complaint identifiers are intentionally retained."
+    },
+    "cleaned_export": {
+        "filename": "data/cleaned_data.csv",
+        "rows": 290950,
+        "column_count": 16,
+        "columns": [
+            "complaint_id",
+            "make",
+            "model",
+            "model_year",
+            "complaint_received_date",
+            "incident_date",
+            "availability_date",
+            "reported_crash",
+            "reported_fire",
+            "reported_injuries",
+            "reported_deaths",
+            "reported_severe_outcome",
+            "component_count",
+            "multiple_components",
+            "complaint_year",
+            "reporting_delay_days"
+        ],
+        "size_mib": 24.37,
+        "unique_complaint_identifiers": true,
+        "description": "Deduplicated complaint-level analytical records with selected cleaned fields."
+    },
+    "validation": {
+        "raw_expected_rows": 413239,
+        "raw_verified_rows": 413239,
+        "cleaned_expected_rows": 290950,
+        "cleaned_verified_rows": 290950,
+        "source_record_reconciliation": true,
+        "csv_structure_verified": true
+    },
+    "privacy": {
+        "narrative_columns_excluded": true,
+        "vin_column_excluded": true,
+        "dealer_contact_columns_excluded": true,
+        "direct_personal_fields_excluded": true,
+        "complaint_identifiers_retained": true,
+        "complete_anonymization_guaranteed": false,
+        "public_release_review_required": true
+    },
+    "original_analytical_datasets_modified": false,
+    "export_status": "SUCCESS"
+}

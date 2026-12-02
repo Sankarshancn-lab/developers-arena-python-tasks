@@ -1,0 +1,682 @@
+[
+    {
+        "dataset": "complaints",
+        "total_records": 418884,
+        "identifier": "ODINO",
+        "unique_identifiers": 291999,
+        "missing_identifiers": 0,
+        "repeated_identifier_rows": 126885,
+        "missing_values": {
+            "CMPLID": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "ODINO": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "MFR_NAME": {
+                "count": 7,
+                "percentage": 0.0
+            },
+            "MAKETXT": {
+                "count": 7,
+                "percentage": 0.0
+            },
+            "MODELTXT": {
+                "count": 7,
+                "percentage": 0.0
+            },
+            "YEARTXT": {
+                "count": 7,
+                "percentage": 0.0
+            },
+            "CRASH": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "FAILDATE": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "FIRE": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "INJURED": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "DEATHS": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "COMPDESC": {
+                "count": 2,
+                "percentage": 0.0
+            },
+            "CITY": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "STATE": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "VIN": {
+                "count": 9437,
+                "percentage": 2.25
+            },
+            "DATEA": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "LDATE": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "MILES": {
+                "count": 268824,
+                "percentage": 64.18
+            },
+            "OCCURENCES": {
+                "count": 404780,
+                "percentage": 96.63
+            },
+            "CDESCR": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "CMPL_TYPE": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "POLICE_RPT_YN": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "PURCH_DT": {
+                "count": 416316,
+                "percentage": 99.39
+            },
+            "ORIG_OWNER_YN": {
+                "count": 5645,
+                "percentage": 1.35
+            },
+            "ANTI_BRAKES_YN": {
+                "count": 5645,
+                "percentage": 1.35
+            },
+            "CRUISE_CONT_YN": {
+                "count": 5645,
+                "percentage": 1.35
+            },
+            "NUM_CYLS": {
+                "count": 392118,
+                "percentage": 93.61
+            },
+            "DRIVE_TRAIN": {
+                "count": 390839,
+                "percentage": 93.3
+            },
+            "FUEL_SYS": {
+                "count": 418593,
+                "percentage": 99.93
+            },
+            "FUEL_TYPE": {
+                "count": 390669,
+                "percentage": 93.26
+            },
+            "TRANS_TYPE": {
+                "count": 417274,
+                "percentage": 99.62
+            },
+            "VEH_SPEED": {
+                "count": 179903,
+                "percentage": 42.95
+            },
+            "DOT": {
+                "count": 416691,
+                "percentage": 99.48
+            },
+            "TIRE_SIZE": {
+                "count": 418535,
+                "percentage": 99.92
+            },
+            "LOC_OF_TIRE": {
+                "count": 416301,
+                "percentage": 99.38
+            },
+            "TIRE_FAIL_TYPE": {
+                "count": 418214,
+                "percentage": 99.84
+            },
+            "ORIG_EQUIP_YN": {
+                "count": 417188,
+                "percentage": 99.6
+            },
+            "MANUF_DT": {
+                "count": 418295,
+                "percentage": 99.86
+            },
+            "SEAT_TYPE": {
+                "count": 418218,
+                "percentage": 99.84
+            },
+            "RESTRAINT_TYPE": {
+                "count": 418268,
+                "percentage": 99.85
+            },
+            "DEALER_NAME": {
+                "count": 380705,
+                "percentage": 90.89
+            },
+            "DEALER_TEL": {
+                "count": 404076,
+                "percentage": 96.46
+            },
+            "DEALER_CITY": {
+                "count": 382599,
+                "percentage": 91.34
+            },
+            "DEALER_STATE": {
+                "count": 382233,
+                "percentage": 91.25
+            },
+            "DEALER_ZIP": {
+                "count": 385836,
+                "percentage": 92.11
+            },
+            "PROD_TYPE": {
+                "count": 7,
+                "percentage": 0.0
+            },
+            "REPAIRED_YN": {
+                "count": 415793,
+                "percentage": 99.26
+            },
+            "MEDICAL_ATTN": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "VEHICLES_TOWED_YN": {
+                "count": 5645,
+                "percentage": 1.35
+            },
+            "STATE_OF_INCIDENT": {
+                "count": 418884,
+                "percentage": 100.0
+            },
+            "VEHICLE_OPERATOR": {
+                "count": 418884,
+                "percentage": 100.0
+            }
+        },
+        "date_ranges": {
+            "LDATE": {
+                "min": "2020-01-01",
+                "max": "2024-12-31",
+                "invalid": 0,
+                "missing": 0
+            },
+            "FAILDATE": {
+                "min": "1917-01-01",
+                "max": "2024-12-31",
+                "invalid": 0,
+                "missing": 0
+            },
+            "DATEA": {
+                "min": "2020-01-01",
+                "max": "2024-12-31",
+                "invalid": 0,
+                "missing": 0
+            }
+        },
+        "category_distributions": {
+            "PROD_TYPE": {
+                "V": 413239,
+                "T": 3091,
+                "E": 1696,
+                "C": 851
+            },
+            "MAKETXT": {
+                "FORD": 72114,
+                "CHEVROLET": 36753,
+                "HONDA": 32109,
+                "HYUNDAI": 26760,
+                "JEEP": 26193,
+                "KIA": 23562,
+                "TOYOTA": 22105,
+                "NISSAN": 18391,
+                "TESLA": 16624,
+                "RAM": 15243,
+                "SUBARU": 14182,
+                "DODGE": 12828,
+                "GMC": 11427,
+                "VOLKSWAGEN": 10502,
+                "CHRYSLER": 8651,
+                "BMW": 8521,
+                "MERCEDES-BENZ": 7917,
+                "MAZDA": 4507,
+                "ACURA": 4383,
+                "AUDI": 4303
+            },
+            "COMPDESC": {
+                "ENGINE": 59770,
+                "ELECTRICAL SYSTEM": 48954,
+                "UNKNOWN OR OTHER": 41033,
+                "POWER TRAIN": 38004,
+                "STEERING": 28889,
+                "SERVICE BRAKES": 25359,
+                "AIR BAGS": 19292,
+                "FUEL/PROPULSION SYSTEM": 18665,
+                "STRUCTURE:BODY": 12822,
+                "SUSPENSION": 11682,
+                "VEHICLE SPEED CONTROL": 11003,
+                "VISIBILITY/WIPER": 9479,
+                "EXTERIOR LIGHTING": 9407,
+                "FORWARD COLLISION AVOIDANCE: AUTOMATIC EMERGENCY BRAKING": 8151,
+                "ENGINE AND ENGINE COOLING": 5475,
+                "FORWARD COLLISION AVOIDANCE: ADAPTIVE CRUISE CONTROL": 5055,
+                "WHEELS": 4261,
+                "FORWARD COLLISION AVOIDANCE: WARNINGS": 4178,
+                "SEAT BELTS": 4085,
+                "SEATS": 4008
+            },
+            "CRASH": {
+                "N": 399759,
+                "Y": 19125
+            },
+            "FIRE": {
+                "N": 410869,
+                "Y": 8015
+            },
+            "CMPL_TYPE": {
+                "IVOQ": 338362,
+                "EVOQ": 79691,
+                "LETR": 725,
+                "CON": 40,
+                "SVOQ": 33,
+                "MIVQ": 25,
+                "VOQ": 4,
+                "DP": 4
+            }
+        }
+    },
+    {
+        "dataset": "recalls",
+        "total_records": 248685,
+        "identifier": "CAMPNO",
+        "unique_identifiers": 15432,
+        "missing_identifiers": 0,
+        "repeated_identifier_rows": 233253,
+        "missing_values": {
+            "RECORD_ID": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "CAMPNO": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "MAKETXT": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "MODELTXT": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "YEARTXT": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "MFGCAMPNO": {
+                "count": 65119,
+                "percentage": 26.19
+            },
+            "COMPNAME": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "MFGNAME": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "BGMAN": {
+                "count": 164379,
+                "percentage": 66.1
+            },
+            "ENDMAN": {
+                "count": 164496,
+                "percentage": 66.15
+            },
+            "RCLTYPECD": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "POTAFF": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "ODATE": {
+                "count": 4718,
+                "percentage": 1.9
+            },
+            "INFLUENCED_BY": {
+                "count": 1,
+                "percentage": 0.0
+            },
+            "MFGTXT": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "RCDATE": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "DATEA": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "RPNO": {
+                "count": 247075,
+                "percentage": 99.35
+            },
+            "FMVSS": {
+                "count": 179902,
+                "percentage": 72.34
+            },
+            "DESC_DEFECT": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "CONEQUENCE_DEFECT": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "CORRECTIVE_ACTION": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "NOTES": {
+                "count": 34692,
+                "percentage": 13.95
+            },
+            "RCL_CMPT_ID": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "MFR_COMP_NAME": {
+                "count": 70705,
+                "percentage": 28.43
+            },
+            "MFR_COMP_DESC": {
+                "count": 74304,
+                "percentage": 29.88
+            },
+            "MFR_COMP_PTNO": {
+                "count": 74700,
+                "percentage": 30.04
+            },
+            "DO_NOT_DRIVE": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "PARK_OUTSIDE": {
+                "count": 0,
+                "percentage": 0.0
+            }
+        },
+        "date_ranges": {
+            "RCDATE": {
+                "min": "2010-01-01",
+                "max": "2026-11-20",
+                "invalid": 0,
+                "missing": 0
+            },
+            "ODATE": {
+                "min": "1980-12-31",
+                "max": "2027-08-16",
+                "invalid": 67,
+                "missing": 4718
+            },
+            "DATEA": {
+                "min": "2010-01-04",
+                "max": "2026-11-23",
+                "invalid": 0,
+                "missing": 0
+            }
+        },
+        "category_distributions": {
+            "RCLTYPECD": {
+                "V": 221862,
+                "T": 20288,
+                "E": 6075,
+                "C": 460
+            },
+            "MAKETXT": {
+                "MERCEDES-BENZ": 45432,
+                "FORD": 11783,
+                "HONDA": 9818,
+                "FORTUNE": 9730,
+                "PRINX": 9591,
+                "TOYOTA": 9577,
+                "LEXUS": 5756,
+                "BMW": 4155,
+                "FCCC": 3837,
+                "PREVOST": 3723,
+                "PETERBILT": 3398,
+                "FREIGHTLINER": 3334,
+                "ACURA": 3063,
+                "NEW FLYER": 2954,
+                "KENWORTH": 2831,
+                "NISSAN": 2822,
+                "AUDI": 2757,
+                "LAND ROVER": 2640,
+                "FOREST RIVER": 2552,
+                "CHEVROLET": 2469
+            },
+            "COMPNAME": {
+                "ELECTRICAL SYSTEM:SOFTWARE": 20542,
+                "TIRES:MARKINGS": 19462,
+                "COMMUNICATION: AUTO CRASH NOTIFICATION": 16688,
+                "EQUIPMENT": 10041,
+                "FUEL SYSTEM, GASOLINE:DELIVERY:FUEL PUMP": 8411,
+                "BACK OVER PREVENTION:DISPLAY FUNCTION": 7903,
+                "ELECTRICAL SYSTEM: INSTRUMENT CLUSTER/PANEL": 5272,
+                "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE": 4515,
+                "ELECTRICAL SYSTEM": 4389,
+                "EQUIPMENT:OTHER:LABELS": 4028,
+                "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA": 3773,
+                "EQUIPMENT ADAPTIVE/MOBILITY": 3649,
+                "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE": 3427,
+                "EQUIPMENT:RECREATIONAL VEHICLE/TRAILER": 3130,
+                "ELECTRICAL SYSTEM:WIRING": 3115,
+                "SEATS": 2379,
+                "EXTERIOR LIGHTING:BRAKE LIGHTS": 2019,
+                "EXTERIOR LIGHTING": 1952,
+                "STEERING": 1927,
+                "SEAT BELTS": 1833
+            },
+            "INFLUENCED_BY": {
+                "MFR": 216862,
+                "ODI": 29898,
+                "OVSC": 1924
+            }
+        }
+    },
+    {
+        "dataset": "investigations",
+        "total_records": 154505,
+        "identifier": "NHTSA_ACTION_NUMBER",
+        "unique_identifiers": 5361,
+        "missing_identifiers": 0,
+        "repeated_identifier_rows": 149144,
+        "missing_values": {
+            "NHTSA_ACTION_NUMBER": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "MAKE": {
+                "count": 1358,
+                "percentage": 0.88
+            },
+            "MODEL": {
+                "count": 1358,
+                "percentage": 0.88
+            },
+            "YEAR": {
+                "count": 1358,
+                "percentage": 0.88
+            },
+            "COMPNAME": {
+                "count": 1363,
+                "percentage": 0.88
+            },
+            "MFR_NAME": {
+                "count": 1358,
+                "percentage": 0.88
+            },
+            "ODATE": {
+                "count": 157,
+                "percentage": 0.1
+            },
+            "CDATE": {
+                "count": 75586,
+                "percentage": 48.92
+            },
+            "CAMPNO": {
+                "count": 28740,
+                "percentage": 18.6
+            },
+            "SUBJECT": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "SUMMARY": {
+                "count": 556,
+                "percentage": 0.36
+            }
+        },
+        "date_ranges": {
+            "ODATE": {
+                "min": "1972-03-10",
+                "max": "2026-11-19",
+                "invalid": 0,
+                "missing": 157
+            },
+            "CDATE": {
+                "min": "1972-05-30",
+                "max": "2026-11-13",
+                "invalid": 0,
+                "missing": 75586
+            }
+        },
+        "category_distributions": {
+            "MAKE": {
+                "HONDA": 16625,
+                "DODGE": 13462,
+                "KIA": 12796,
+                "FORD": 10433,
+                "BMW": 9882,
+                "HYUNDAI": 9837,
+                "MAZDA": 7306,
+                "TOYOTA": 6332,
+                "CHRYSLER": 4908,
+                "SUBARU": 4754,
+                "INFINITI": 4333,
+                "CHEVROLET": 3951,
+                "ACURA": 3553,
+                "NISSAN": 3344,
+                "GMC": 2433,
+                "MITSUBISHI": 2361,
+                "LEXUS": 2075,
+                "RICON": 2060,
+                "PONTIAC": 2007,
+                "TESLA": 1645
+            },
+            "COMPNAME": {
+                "AIR BAGS": 37860,
+                "AIR BAGS:FRONTAL": 37676,
+                "SERVICE BRAKES, HYDRAULIC": 2526,
+                "ELECTRICAL SYSTEM": 2459,
+                "VEHICLE SPEED CONTROL:LINKAGES": 2329,
+                "ENGINE AND ENGINE COOLING": 2089,
+                "EQUIPMENT:MECHANICAL:WRECKER AND WHEEL LIFT DEVICES": 1902,
+                "AIR BAGS:FRONTAL:DRIVER SIDE:INFLATOR MODULE": 1563,
+                "SUSPENSION": 1520,
+                "AIR BAGS:FRONTAL:PASSENGER SIDE:INFLATOR MODULE": 1487,
+                "EXTERIOR LIGHTING": 1367,
+                "ELECTRICAL SYSTEM:WIRING:FRONT UNDERHOOD": 1230,
+                "EXTERIOR LIGHTING:HEADLIGHTS": 1156,
+                "STEERING": 1126,
+                "EQUIPMENT:RECREATIONAL VEHICLE/TRAILER": 1100,
+                "ENGINE": 1037,
+                "STRUCTURE": 1012,
+                "ELECTRICAL SYSTEM:PROPULSION SYSTEM": 956,
+                "LATCHES/LOCKS/LINKAGES": 929,
+                "ELECTRICAL SYSTEM:ALTERNATOR/GENERATOR/REGULATOR": 917
+            }
+        }
+    },
+    {
+        "dataset": "recall_documents",
+        "total_records": 216204,
+        "identifier": "NHTSA ID",
+        "unique_identifiers": 3583,
+        "missing_identifiers": 0,
+        "repeated_identifier_rows": 212621,
+        "missing_values": {
+            "NHTSA ID": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "DOCUMENT NAME": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "MAKE": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "MODEL": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "MODEL YEAR": {
+                "count": 0,
+                "percentage": 0.0
+            },
+            "SUMMARY": {
+                "count": 0,
+                "percentage": 0.0
+            }
+        },
+        "date_ranges": {},
+        "category_distributions": {
+            "MAKE": {
+                "HONDA": 20858,
+                "MERCEDES-BENZ": 20134,
+                "CHEVROLET": 10693,
+                "BMW": 10593,
+                "SUBARU": 8854,
+                "ACURA": 8786,
+                "TOYOTA": 8135,
+                "LEXUS": 7773,
+                "KIA": 7603,
+                "FORD": 6876,
+                "GMC": 6652,
+                "AUDI": 5264,
+                "RAM": 4243,
+                "HYUNDAI": 4236,
+                "CADILLAC": 4057,
+                "PORSCHE": 3310,
+                "FREIGHTLINER": 3240,
+                "MERCEDES BENZ": 3151,
+                "FERRARI": 2968,
+                "JEEP": 2943
+            }
+        }
+    }
+]

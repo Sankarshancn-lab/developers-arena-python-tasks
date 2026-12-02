@@ -1,0 +1,19 @@
+{
+    "total_complaints": 290950,
+    "available_narratives": 290950,
+    "missing_narratives": 0,
+    "narrative_coverage_percent": 100.0,
+    "distinct_normalized_narratives": 287631,
+    "duplicate_narratives_beyond_first": 3319,
+    "complaints_in_duplicate_text_groups": 4505,
+    "narratives_below_10_words": 9158,
+    "narratives_above_1000_words": 0,
+    "median_word_count": 85.0,
+    "mean_word_count": 100.67531534627943,
+    "privacy_pattern_counts": {
+        "possible_email_addresses": 95,
+        "possible_phone_numbers": 5363,
+        "possible_vin_identifiers": 99,
+        "possible_urls": 2193
+    }
+}

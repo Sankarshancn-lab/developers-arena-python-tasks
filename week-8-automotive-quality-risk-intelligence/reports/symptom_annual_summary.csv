@@ -1,0 +1,101 @@
+complaint_year,symptom_id,symptom_name,eligible_complaints,affirmed_complaints,affirmed_detection_pct
+2020,SYM001,Engine stalling,56610,2160,3.81558
+2020,SYM002,Loss of propulsion power,56610,537,0.948596
+2020,SYM003,Engine overheating,56610,69,0.121887
+2020,SYM004,Excessive oil consumption,56610,123,0.217276
+2020,SYM005,Engine knocking,56610,90,0.158983
+2020,SYM006,Braking malfunction,56610,494,0.872637
+2020,SYM007,Unexpected braking,56610,15,0.026497
+2020,SYM008,Steering difficulty,56610,481,0.849673
+2020,SYM009,Steering assist loss,56610,628,1.109345
+2020,SYM010,Transmission slipping,56610,164,0.289701
+2020,SYM011,Gear shifting malfunction,56610,241,0.42572
+2020,SYM012,Starting failure,56610,794,1.402579
+2020,SYM013,Battery malfunction,56610,299,0.528175
+2020,SYM014,Smoke,56610,368,0.650062
+2020,SYM015,Burning odour,56610,209,0.369193
+2020,SYM016,Fuel leakage,56610,343,0.6059
+2020,SYM017,Air bag non-deployment,56610,667,1.178237
+2020,SYM018,Unintended acceleration,56610,122,0.21551
+2020,SYM019,Windshield cracking,56610,611,1.079315
+2020,SYM020,Camera malfunction,56610,59,0.104222
+2021,SYM001,Engine stalling,47504,1766,3.717582
+2021,SYM002,Loss of propulsion power,47504,498,1.048333
+2021,SYM003,Engine overheating,47504,74,0.155776
+2021,SYM004,Excessive oil consumption,47504,119,0.250505
+2021,SYM005,Engine knocking,47504,99,0.208404
+2021,SYM006,Braking malfunction,47504,404,0.850455
+2021,SYM007,Unexpected braking,47504,28,0.058942
+2021,SYM008,Steering difficulty,47504,447,0.940973
+2021,SYM009,Steering assist loss,47504,578,1.21674
+2021,SYM010,Transmission slipping,47504,110,0.231559
+2021,SYM011,Gear shifting malfunction,47504,185,0.389441
+2021,SYM012,Starting failure,47504,729,1.534608
+2021,SYM013,Battery malfunction,47504,422,0.888346
+2021,SYM014,Smoke,47504,395,0.831509
+2021,SYM015,Burning odour,47504,216,0.454699
+2021,SYM016,Fuel leakage,47504,282,0.593634
+2021,SYM017,Air bag non-deployment,47504,564,1.187268
+2021,SYM018,Unintended acceleration,47504,132,0.277871
+2021,SYM019,Windshield cracking,47504,537,1.130431
+2021,SYM020,Camera malfunction,47504,66,0.138936
+2022,SYM001,Engine stalling,51759,1784,3.446744
+2022,SYM002,Loss of propulsion power,51759,575,1.110918
+2022,SYM003,Engine overheating,51759,117,0.226048
+2022,SYM004,Excessive oil consumption,51759,157,0.303329
+2022,SYM005,Engine knocking,51759,113,0.21832
+2022,SYM006,Braking malfunction,51759,520,1.004656
+2022,SYM007,Unexpected braking,51759,699,1.35049
+2022,SYM008,Steering difficulty,51759,358,0.691667
+2022,SYM009,Steering assist loss,51759,883,1.705984
+2022,SYM010,Transmission slipping,51759,156,0.301397
+2022,SYM011,Gear shifting malfunction,51759,226,0.436639
+2022,SYM012,Starting failure,51759,716,1.383334
+2022,SYM013,Battery malfunction,51759,281,0.542901
+2022,SYM014,Smoke,51759,549,1.060685
+2022,SYM015,Burning odour,51759,296,0.571881
+2022,SYM016,Fuel leakage,51759,261,0.50426
+2022,SYM017,Air bag non-deployment,51759,579,1.118646
+2022,SYM018,Unintended acceleration,51759,147,0.284009
+2022,SYM019,Windshield cracking,51759,406,0.784405
+2022,SYM020,Camera malfunction,51759,88,0.170019
+2023,SYM001,Engine stalling,60783,1946,3.201553
+2023,SYM002,Loss of propulsion power,60783,705,1.159864
+2023,SYM003,Engine overheating,60783,221,0.363589
+2023,SYM004,Excessive oil consumption,60783,215,0.353717
+2023,SYM005,Engine knocking,60783,106,0.174391
+2023,SYM006,Braking malfunction,60783,487,0.801211
+2023,SYM007,Unexpected braking,60783,343,0.564303
+2023,SYM008,Steering difficulty,60783,442,0.727177
+2023,SYM009,Steering assist loss,60783,831,1.367159
+2023,SYM010,Transmission slipping,60783,195,0.320813
+2023,SYM011,Gear shifting malfunction,60783,259,0.426106
+2023,SYM012,Starting failure,60783,697,1.146702
+2023,SYM013,Battery malfunction,60783,196,0.322459
+2023,SYM014,Smoke,60783,641,1.054571
+2023,SYM015,Burning odour,60783,326,0.536334
+2023,SYM016,Fuel leakage,60783,234,0.384976
+2023,SYM017,Air bag non-deployment,60783,568,0.934472
+2023,SYM018,Unintended acceleration,60783,170,0.279683
+2023,SYM019,Windshield cracking,60783,242,0.398138
+2023,SYM020,Camera malfunction,60783,98,0.161229
+2024,SYM001,Engine stalling,64790,2092,3.228893
+2024,SYM002,Loss of propulsion power,64790,775,1.196172
+2024,SYM003,Engine overheating,64790,432,0.66677
+2024,SYM004,Excessive oil consumption,64790,181,0.279364
+2024,SYM005,Engine knocking,64790,124,0.191388
+2024,SYM006,Braking malfunction,64790,509,0.785615
+2024,SYM007,Unexpected braking,64790,93,0.143541
+2024,SYM008,Steering difficulty,64790,437,0.674487
+2024,SYM009,Steering assist loss,64790,653,1.007872
+2024,SYM010,Transmission slipping,64790,208,0.321037
+2024,SYM011,Gear shifting malfunction,64790,278,0.429079
+2024,SYM012,Starting failure,64790,760,1.173021
+2024,SYM013,Battery malfunction,64790,256,0.395123
+2024,SYM014,Smoke,64790,770,1.188455
+2024,SYM015,Burning odour,64790,331,0.510881
+2024,SYM016,Fuel leakage,64790,217,0.334928
+2024,SYM017,Air bag non-deployment,64790,475,0.733138
+2024,SYM018,Unintended acceleration,64790,159,0.245408
+2024,SYM019,Windshield cracking,64790,179,0.276277
+2024,SYM020,Camera malfunction,64790,84,0.12965

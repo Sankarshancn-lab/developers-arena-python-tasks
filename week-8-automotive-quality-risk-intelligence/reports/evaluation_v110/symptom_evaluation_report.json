@@ -1,0 +1,127 @@
+{
+    "evaluation_version": "1.1.0",
+    "dictionary_version": "1.1.0",
+    "extraction_version": "1.0.0",
+    "created_at_utc": "2026-12-01T08:37:55.308885+00:00",
+    "evaluation_type": "DEVELOPMENT_SET_REEVALUATION",
+    "independent_ground_truth": false,
+    "independent_holdout": false,
+    "frozen_reference_verified": true,
+    "pilot_complaints": 30,
+    "symptom_categories": 20,
+    "supported_categories": 12,
+    "unsupported_categories": 8,
+    "dictionary_pattern_count": 175,
+    "micro_metrics": {
+        "decisions": 600,
+        "positive_support": 20,
+        "predicted_positive": 10,
+        "true_positive": 10,
+        "false_positive": 0,
+        "false_negative": 10,
+        "true_negative": 580,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1_score": 0.6666666666666666,
+        "specificity": 1.0,
+        "accuracy": 0.9833333333333333
+    },
+    "candidate_detection_metrics": {
+        "decisions": 600,
+        "positive_support": 26,
+        "predicted_positive": 10,
+        "true_positive": 10,
+        "false_positive": 0,
+        "false_negative": 16,
+        "true_negative": 574,
+        "precision": 1.0,
+        "recall": 0.38461538461538464,
+        "f1_score": 0.5555555555555556,
+        "specificity": 1.0,
+        "accuracy": 0.9733333333333334
+    },
+    "macro_supported_categories": {
+        "precision": {
+            "value": 1.0,
+            "defined_categories": 8
+        },
+        "recall": {
+            "value": 0.611111111111111,
+            "defined_categories": 12
+        },
+        "f1_score": {
+            "value": 0.625,
+            "defined_categories": 12
+        }
+    },
+    "macro_all_defined_categories": {
+        "precision": {
+            "value": 1.0,
+            "defined_categories": 8
+        },
+        "recall": {
+            "value": 0.611111111111111,
+            "defined_categories": 12
+        },
+        "f1_score": {
+            "value": 0.625,
+            "defined_categories": 12
+        }
+    },
+    "complaint_exact_binary_match_rate": 0.7333333333333333,
+    "exact_context_match_rate_all_decisions": 0.9733333333333334,
+    "exact_context_match_rate_relevant_decisions": 0.38461538461538464,
+    "context_relevant_decisions": 26,
+    "binary_error_count": 10,
+    "context_error_count": 16,
+    "all_nonpositive_baseline_accuracy": 0.9666666666666667,
+    "baseline_micro_metrics": {
+        "decisions": 600,
+        "positive_support": 20,
+        "predicted_positive": 2,
+        "true_positive": 2,
+        "false_positive": 0,
+        "false_negative": 18,
+        "true_negative": 580,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1_score": 0.18181818181818182,
+        "specificity": 1.0,
+        "accuracy": 0.97
+    },
+    "baseline_candidate_metrics": {
+        "decisions": 600,
+        "positive_support": 26,
+        "predicted_positive": 2,
+        "true_positive": 2,
+        "false_positive": 0,
+        "false_negative": 24,
+        "true_negative": 574,
+        "precision": 1.0,
+        "recall": 0.07692307692307693,
+        "f1_score": 0.14285714285714285,
+        "specificity": 1.0,
+        "accuracy": 0.96
+    },
+    "file_sha256": {
+        "data\\processed\\symptom_validation_local\\development_pilot_frozen.csv": "9cd8397f9efa0fae473650c33c1f2330fa717d662bc5416876e9203d295688f9",
+        "reports\\baseline_v1\\symptom_pilot_freeze_report.json": "e93e3f7f5b9770ce8b158efd4ed5c2fa482203076a357a9974288b31f7cd69a1",
+        "reports\\baseline_v1\\symptom_evaluation_report.json": "8fe2831298a747fd86cd6f110be78719cd5b5e09f57e989e2362f41841be68ae",
+        "src\\symptom_dictionary.py": "45c28cb4aada4e7a5a10660dd6f2d26e69cf8988234fbfe885ac6c6fcd4a247c",
+        "src\\symptom_extraction.py": "7f9975a3485e32cb1ffd1036bce3a99e3b98301443c62f4d6103425554c73be7",
+        "src\\symptom_dictionary_v102_baseline.py.bak": "3ba3caa42c1650a804ebb1fcf95f3542af5ee2aa8821c4f4880df70d73aeedc3",
+        "src\\symptom_extraction_v100_baseline.py.bak": "7f9975a3485e32cb1ffd1036bce3a99e3b98301443c62f4d6103425554c73be7",
+        "src\\symptom_evaluation.py": "b48d51caef239bc98909d4be78ee257739f46648e3719b0315c374ee8811dc38",
+        "src\\symptom_evaluation_v110.py": "d53b872baa63c607936be77c41fab3bbe2f7b76c85b72e34d6def1f46bc2af60"
+    },
+    "limitations": [
+        "Same development complaints used for diagnostics and re-evaluation.",
+        "Dictionary expansion informed by baseline errors.",
+        "No independent generalization estimate.",
+        "Only 30 complaints and 20 affirmed decisions.",
+        "AI-assisted reference annotations.",
+        "Eight categories have no affirmed examples.",
+        "Automated regression tests are controlled examples.",
+        "Reported symptoms are not confirmed vehicle defects."
+    ]
+}

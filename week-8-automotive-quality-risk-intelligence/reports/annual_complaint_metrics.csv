@@ -1,0 +1,6 @@
+analysis_year,total_complaints,reported_crash_complaints,reported_fire_complaints,reported_injury_complaints,reported_fatality_complaints,severe_outcome_complaints,known_severity_complaints,severe_outcome_percent,complaint_yoy_growth_percent
+2020,58465,2458,1116,1595,52,3908,58465,6.68,
+2021,49044,2119,1103,1387,46,3510,49044,7.16,-16.11
+2022,53221,2189,955,1401,46,3482,53221,6.54,8.52
+2023,62775,2477,970,1643,55,3884,62775,6.19,17.95
+2024,67445,2149,864,1269,34,3369,67445,5.0,7.44

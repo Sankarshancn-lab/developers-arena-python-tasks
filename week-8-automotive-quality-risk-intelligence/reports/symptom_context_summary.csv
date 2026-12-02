@@ -1,0 +1,7 @@
+context_status,complaint_symptom_relationships,share_of_candidate_relationships_pct
+AFFIRMED,42971,89.314516
+NEGATED,1708,3.55005
+UNCERTAIN,424,0.881277
+HYPOTHETICAL,692,1.438311
+AMBIGUOUS,3266,6.788327
+MIXED_CONTEXT,923,1.91844

@@ -1,0 +1,18 @@
+{
+    "analysis_period": "DEVELOPMENT",
+    "development_documents": 155873,
+    "vocabulary_size": 30000,
+    "component_families_analyzed": 22,
+    "severity_groups_analyzed": 2,
+    "selected_term_records": 720,
+    "distinct_selected_terms": 506,
+    "maximum_terms_per_group": 30,
+    "minimum_group_documents": 500,
+    "minimum_term_documents": 30,
+    "ranking_method": "MEAN_TFIDF_DIFFERENCE",
+    "prevalence_ratio_smoothing": 0.5,
+    "unknown_severity_excluded": 0,
+    "duplicate_narratives_retained": true,
+    "privacy_warning": "Unrestricted extracted terminology must remain local pending privacy review.",
+    "interpretation_warning": "Distinctive terms are descriptive associations, not confirmed defects or causal relationships."
+}

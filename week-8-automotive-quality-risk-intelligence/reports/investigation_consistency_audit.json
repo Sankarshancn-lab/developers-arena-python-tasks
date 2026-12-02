@@ -1,0 +1,31 @@
+{
+    "total_records": 154505,
+    "unique_investigations": 5361,
+    "investigation_field_conflicts": {
+        "opening_date": 0,
+        "closing_date": 0,
+        "SUBJECT": 0,
+        "SUMMARY": 0,
+        "MFR_NAME": 230
+    },
+    "investigations_opened_in_period": 193,
+    "earlier_confirmed_overlap": 62,
+    "earlier_unknown_closure": 43,
+    "missing_opening_date_investigations": 108,
+    "missing_closing_date_investigations": 228,
+    "invalid_date_sequence_investigations": 3,
+    "unique_vehicle_component_relationships": 51920,
+    "repeated_relationship_rows": 102585,
+    "investigation_recall_links": 2901,
+    "matched_study_period_links": 52,
+    "matched_investigations": 33,
+    "matched_recall_campaigns": 52,
+    "recall_linkage_coverage_percent": 1.14,
+    "annual_investigation_counts": {
+        "2020": 31,
+        "2021": 35,
+        "2022": 27,
+        "2023": 42,
+        "2024": 58
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "input_term_records": 720,
+    "distinct_input_terms": 506,
+    "controlled_term_records": 323,
+    "excluded_unrestricted_records": 397,
+    "selected_term_records": 299,
+    "distinct_selected_terms": 181,
+    "groups_represented": 24,
+    "allowlist_size": 262,
+    "maximum_terms_per_group": 15,
+    "analysis_period": "DEVELOPMENT",
+    "privacy_method": "EXACT_TOKEN_ALLOWLIST",
+    "interpretation_warning": "Controlled terms are candidate automotive terminology, not validated symptom labels."
+}

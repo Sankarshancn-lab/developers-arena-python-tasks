@@ -1,0 +1,118 @@
+{
+    "pipeline_version": "1.0.0",
+    "created_at_utc": "2026-12-01T10:29:28.547571+00:00",
+    "history_start": "2010-01-01",
+    "study_start": "2020-01-01",
+    "study_end": "2024-12-31",
+    "outcome_cutoff": "2025-12-31",
+    "primary_horizon_days": 180,
+    "evaluation_horizons_days": [
+        30,
+        90,
+        180,
+        365
+    ],
+    "total_validation_campaigns": 13045,
+    "campaigns_by_period": {
+        "HISTORICAL_CONTEXT": 7607,
+        "PRIMARY_STUDY": 4547,
+        "EXTENDED_FOLLOWUP": 891
+    },
+    "family_relationships": 98487,
+    "cohort_relationships": 89505,
+    "family_matching_eligible_campaigns": 12910,
+    "cohort_matching_eligible_campaigns": 12928,
+    "raw_data_audit": {
+        "raw_records": 248685,
+        "vehicle_records": 221862,
+        "selected_vehicle_records": 209164,
+        "excluded_after_2025": 12698,
+        "raw_date_min": "2010-01-01",
+        "raw_date_max": "2026-11-19"
+    },
+    "campaign_attribute_conflicts": {
+        "potential_units_affected": 0,
+        "recall_initiated_by": 0
+    },
+    "relationship_audit": {
+        "source_exact_relationships": 104414,
+        "invalid_vehicle_relationships": 382,
+        "eligible_exact_relationships": 103883,
+        "unique_campaign_family_relationships": 98487,
+        "unique_campaign_cohort_relationships": 89505,
+        "unmapped_component_roots": []
+    },
+    "original_dataset_reconciliation": {
+        "campaign_reconciliation": {
+            "original_keys": 4547,
+            "reconstructed_keys": 4547,
+            "missing_keys": 0,
+            "unexpected_keys": 0
+        },
+        "relationship_reconciliation": {
+            "original_keys": 34014,
+            "reconstructed_keys": 34014,
+            "missing_keys": 0,
+            "unexpected_keys": 0
+        }
+    },
+    "followup_coverage": [
+        {
+            "horizon_days": 30,
+            "total_alerts": 10900,
+            "complete_followup_alerts": 10900,
+            "right_censored_alerts": 0,
+            "latest_required_date": "2025-01-31"
+        },
+        {
+            "horizon_days": 90,
+            "total_alerts": 10900,
+            "complete_followup_alerts": 10900,
+            "right_censored_alerts": 0,
+            "latest_required_date": "2025-04-01"
+        },
+        {
+            "horizon_days": 180,
+            "total_alerts": 10900,
+            "complete_followup_alerts": 10900,
+            "right_censored_alerts": 0,
+            "latest_required_date": "2025-06-30"
+        },
+        {
+            "horizon_days": 365,
+            "total_alerts": 10900,
+            "complete_followup_alerts": 10731,
+            "right_censored_alerts": 169,
+            "latest_required_date": "2026-01-01"
+        }
+    ],
+    "frozen_alerts": 10900,
+    "frozen_risk_scores_preserved": true,
+    "primary_matching_keys": [
+        "make",
+        "model",
+        "model_year",
+        "component_family"
+    ],
+    "secondary_matching_keys": [
+        "make",
+        "model",
+        "model_year"
+    ],
+    "execution_seconds": 6.834,
+    "file_sha256": {
+        "data/raw/recalls/FLAT_RCL_POST_2010.txt": "1cd726671a87e6829d20a95ce9f6cc570772be4ea69f839733e8c50e01c6811a",
+        "data/processed/recall_campaigns.parquet": "a456e236e2f00b6df68591da18d1a2b2c9d5c4c43bbcd8cb541f90e719b50ab6",
+        "data/processed/recall_vehicles_harmonized.parquet": "295e2bbf58a9815f71e10d964d6c3bfeca817acc181f89d5f9a1cf34411484d1",
+        "data/processed/quality_risk_scores.parquet": "8f3dd2668937bb1f893b34914fa2a1616c5e882c3fdcc064db274352a9012eaf",
+        "reports/quality_risk_scoring_report.json": "3d7213550191c1640e3a1eef50c396ef6e3e59dd27b520e583bd064061d5226a",
+        "data/processed/recall_validation_campaigns.parquet": "0644da518dd741f895c3b0a10f404e64350f9a7e18453bb7842dcbbaf3ff7b30",
+        "data/processed/recall_validation_relationships.parquet": "b4d9e54b279703325c95844e5a161e6fb625d236e329905b4908415479c6416f",
+        "data/processed/recall_validation_vehicle_cohorts.parquet": "fac54e74c70d2e2806d40324be3798ecd8239d17e23d435c01490e2a1e52f2cc",
+        "reports/recall_validation_annual_summary.csv": "3e2f6d6c42215dc0f2120f40278cd8915c4acd3a12d87e09547e9e03caf52b3a",
+        "reports/recall_validation_component_summary.csv": "5e38a404ab55759a4e062a2c6f1d88c0a87670e4121488b6accc65a168874cad",
+        "docs/recall_validation_data_methodology.md": "1cb9bb99dc0dd36a2827a7fc9f16fcb0c585074aaa45a50deec23ff2082d872d",
+        "src/prepare_recall_validation_data.py": "f94ead1fbbeeb3df626fd80c37e4a2efe606930662c7f52af8bb54b005929a16"
+    },
+    "integrity_checks_passed": true
+}

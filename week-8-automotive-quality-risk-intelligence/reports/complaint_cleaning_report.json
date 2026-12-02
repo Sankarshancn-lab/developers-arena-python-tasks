@@ -1,0 +1,18 @@
+{
+    "raw_records": 418884,
+    "vehicle_records": 413239,
+    "non_vehicle_records_excluded": 5645,
+    "vehicle_records_in_study_period": 413239,
+    "unique_vehicle_complaints": 290950,
+    "complaint_component_records": 413239,
+    "multiple_component_complaints": 87322,
+    "unknown_model_year_complaints": 316,
+    "incident_after_received_complaints": 5,
+    "incident_before_1980_complaints": 32,
+    "reported_crash_complaints": 11392,
+    "reported_fire_complaints": 5008,
+    "reported_injury_complaints": 7295,
+    "reported_fatality_complaints": 233,
+    "reported_severe_outcome_complaints": 18153,
+    "missing_component_records": 1
+}

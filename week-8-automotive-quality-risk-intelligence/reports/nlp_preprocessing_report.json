@@ -1,0 +1,27 @@
+{
+    "total_complaints": 290950,
+    "eligible_narratives": 281446,
+    "ineligible_narratives": 9504,
+    "nlp_eligibility_percent": 96.73,
+    "minimum_cleaned_words": 10,
+    "narratives_with_masked_patterns": 7582,
+    "total_patterns_masked": 8852,
+    "duplicate_raw_narrative_members": 4505,
+    "duplicate_cleaned_narrative_members": 5922,
+    "possible_source_length_limit_records": 41,
+    "empty_cleaned_narratives": 24,
+    "median_cleaned_word_count": 82.0,
+    "temporal_split_counts": {
+        "DEVELOPMENT": 160730,
+        "HOLDOUT": 67445,
+        "VALIDATION": 62775
+    },
+    "residual_privacy_pattern_counts": {
+        "url": 0,
+        "email": 0,
+        "vin": 0,
+        "phone": 0
+    },
+    "development_end": "2022-12-31",
+    "privacy_warning": "Pattern masking does not guarantee anonymization. Narrative-level data must remain local."
+}

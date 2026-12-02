@@ -1,0 +1,37 @@
+{
+    "validation_version": "1.0.0",
+    "dictionary_version": "1.0.2",
+    "extraction_version": "1.0.0",
+    "temporal_split": "DEVELOPMENT",
+    "population_size": 160730,
+    "sample_size": 100,
+    "random_seed": 42,
+    "sampling_method": "Simple random sampling without replacement",
+    "sampling_unit": "Unique complaint ID",
+    "symptom_categories": 20,
+    "annotation_labels": {
+        "A": "AFFIRMED",
+        "N": "NEGATED",
+        "U": "UNCERTAIN",
+        "H": "HYPOTHETICAL",
+        "M": "AMBIGUOUS",
+        "X": "NOT_MENTIONED",
+        "R": "REVIEW_REQUIRED"
+    },
+    "nlp_eligible_records": 98,
+    "duplicate_narrative_records": 1,
+    "available_narratives": 100,
+    "predictions_excluded": true,
+    "annotation_completed": false,
+    "annotation_file_sha256_at_creation": "4ac6239f2fc34f27ffac3a51bc7ba7956db0a6f493dfdcacf3e15cf44da5c968",
+    "manifest_file_sha256": "be6283667c2d423a4526c37a35607202f8020a28e554e166e3d12ccd4fcd8d76",
+    "input_dataset_sha256": "792e21334eba94382bd80fd3acbedd0a81d0111422fd59ddaee653c155a090fb",
+    "limitations": [
+        "Sample size is a practical design choice.",
+        "Rare symptoms may have insufficient support.",
+        "Masked text is not guaranteed anonymous.",
+        "Manual labels are not engineering diagnoses.",
+        "Single annotator bias may remain.",
+        "Duplicate narratives may reduce independence."
+    ]
+}
