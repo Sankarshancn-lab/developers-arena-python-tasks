@@ -43,7 +43,7 @@ from pptx.enum.shapes import MSO_SHAPE
 ROOT = Path(__file__).resolve().parents[1]
 
 REPORTS = ROOT / "reports"
-PRESENTATION = ROOT / "presentation"
+PRESENTATION = ROOT / "presentations"
 VISUALIZATIONS = ROOT / "visualizations"
 DATA = ROOT / "data" / "processed"
 

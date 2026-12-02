@@ -168,7 +168,7 @@ Streamlit, Plotly, Jupyter and Pytest.
 | data/ | Local source and processed data |
 | notebooks/ | Executed analytical notebooks |
 | reports/ | Results and PDF reports |
-| presentation/ | Business presentation |
+| presentations/ | Business presentation |
 | visualizations/ | Analytical charts |
 | docs/ | Methodology and business documentation |
 | portfolio/ | Project case study |
@@ -194,7 +194,7 @@ See [Reproducibility Guide](docs/reproducibility.md).
 - [Advanced Analysis](notebooks/3_analysis.ipynb)
 - [Executive Summary](reports/executive_summary.pdf)
 - [Technical Report](reports/technical_report.pdf)
-- [Business Presentation](presentation/business_presentation.pptx)
+- [Business Presentation](presentations/business_presentation.pptx)
 - [Business Recommendations](docs/business_recommendations.md)
 - [Implementation Plan](docs/business_implementation_plan.md)
 - [Methodology](docs/project_methodology.md)
@@ -556,7 +556,7 @@ footer {
     Technical Report</a>
 
     <a class="button"
-    href="../presentation/business_presentation.pptx">
+    href="../presentations/business_presentation.pptx">
     Presentation</a>
 </div>
 
@@ -736,7 +736,7 @@ required = [
     "capstone_analysis.ipynb",
     "reports/executive_summary.pdf",
     "reports/technical_report.pdf",
-    "presentation/business_presentation.pptx",
+    "presentations/business_presentation.pptx",
     "portfolio/index.html"
 ]
 

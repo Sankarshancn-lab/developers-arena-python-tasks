@@ -1,5 +1,55 @@
 # Automotive Quality Risk Intelligence (AQRI)
 
+<!-- AQRI_FINAL_SUBMISSION_START -->
+
+## Week 8 Submission Deliverables
+
+| Deliverable | File |
+|---|---|
+| Consolidated analysis | [Notebook](capstone_analysis.ipynb) |
+| Executive summary | [PDF](reports/executive_summary.pdf) |
+| Technical report | [PDF](reports/technical_report.pdf) |
+| Business presentation | [PowerPoint](presentations/business_presentation.pptx) |
+| Dataset documentation | [Data directory](data/README.md) |
+| Technical compliance | [Requirements mapping](docs/technical_requirements.md) |
+| Application screenshots | [Screenshot gallery](docs/application_screenshots.md) |
+| Business recommendations | [Documentation](docs/business_recommendations.md) |
+| Implementation plan | [Roadmap](docs/business_implementation_plan.md) |
+| Reproducibility | [Setup guide](docs/reproducibility.md) |
+| Portfolio | [Case study](portfolio/index.html) |
+
+## Working Application Screenshots
+
+The project includes 22 captured application screenshots.
+
+View the [complete application screenshot gallery](docs/application_screenshots.md).
+
+![Screenshot 2026-12-02 171559](screenshots/Screenshot%202026-12-02%20171559.png)
+
+![Screenshot 2026-12-02 171613](screenshots/Screenshot%202026-12-02%20171613.png)
+
+![Screenshot 2026-12-02 171623](screenshots/Screenshot%202026-12-02%20171623.png)
+
+![Screenshot 2026-12-02 171634](screenshots/Screenshot%202026-12-02%20171634.png)
+
+## Technical Requirements Summary
+
+| Requirement | Achievement |
+|---|---|
+| Minimum dataset size | 290,950 cleaned complaints |
+| At least 3 analytical techniques | More than 3 implemented |
+| At least 5 visualizations | 25 visualizations |
+| Statistical analysis | 6 exploratory hypotheses |
+| Business recommendations | Completed |
+| Implementation plan | Completed |
+| Working application screenshots | Included |
+| Consolidated notebook | Included |
+| Automated tests | 247 passed |
+
+**Dataset note:** The two submission CSV exports are retained locally pending public-distribution review. See [dataset documentation](data/README.md).
+
+<!-- AQRI_FINAL_SUBMISSION_END -->
+
 Historical complaint analytics for emerging vehicle quality
 concerns and explainable investigation prioritization.
 
@@ -152,7 +202,7 @@ Streamlit, Plotly, Jupyter and Pytest.
 | data/ | Local source and processed data |
 | notebooks/ | Executed analytical notebooks |
 | reports/ | Results and PDF reports |
-| presentation/ | Business presentation |
+| presentations/ | Business presentation |
 | visualizations/ | Analytical charts |
 | docs/ | Methodology and business documentation |
 | portfolio/ | Project case study |
@@ -178,7 +228,7 @@ See [Reproducibility Guide](docs/reproducibility.md).
 - [Advanced Analysis](notebooks/3_analysis.ipynb)
 - [Executive Summary](reports/executive_summary.pdf)
 - [Technical Report](reports/technical_report.pdf)
-- [Business Presentation](presentation/business_presentation.pptx)
+- [Business Presentation](presentations/business_presentation.pptx)
 - [Business Recommendations](docs/business_recommendations.md)
 - [Implementation Plan](docs/business_implementation_plan.md)
 - [Methodology](docs/project_methodology.md)
