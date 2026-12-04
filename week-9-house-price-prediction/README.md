@@ -151,3 +151,102 @@ These findings demonstrate the model's ability to learn
 relationships within the provided dataset. They do not
 establish perfect prediction accuracy in real-world
 housing markets.
+
+
+## Project Objectives
+
+- Understand and analyse the provided housing dataset.
+- Implement simple linear regression from scratch.
+- Develop regression models using scikit-learn.
+- Compare model performance using cross-validation.
+- Evaluate predictions using appropriate regression metrics.
+- Identify influential property characteristics.
+
+## Detailed Setup and Installation
+
+### Prerequisites
+
+- Python 3
+- Git
+- Jupyter Notebook
+
+### Installation Steps
+
+1. Clone the GitHub repository.
+2. Navigate to the week-9-house-price-prediction directory.
+3. Create a virtual environment using `python -m venv .venv`.
+4. Activate the environment on Windows using `.venv/Scripts/activate`.
+5. Install dependencies using `pip install -r requirements.txt`.
+6. Launch Jupyter Notebook using `jupyter notebook`.
+7. Open house_price_prediction.ipynb.
+8. Run all notebook cells sequentially.
+
+## Code Structure Explanation
+
+| File / Directory | Description |
+| --- | --- |
+| house_price_prediction.ipynb | Complete machine learning implementation |
+| house_prices.csv | Original housing dataset |
+| house_data.csv | Identical dataset copy for internship submission |
+| model_evaluation_report.md | Detailed model evaluation, findings and limitations |
+| requirements.txt | Python dependencies for reproducibility |
+| predictions_vs_actual.png | Comparison of actual and predicted house prices |
+| visualizations/ | Exploratory analysis and model evaluation charts |
+| screenshots/ | Screenshots demonstrating notebook execution |
+| README.md | Project documentation and execution instructions |
+| .gitignore | Excludes virtual environments and temporary files |
+
+## Notebook Workflow
+
+| Section | Description |
+| --- | --- |
+| Dataset Understanding | Loads and examines the housing dataset |
+| Data Quality Assessment | Checks missing values, duplicates and anomalies |
+| Exploratory Data Analysis | Examines distributions and feature relationships |
+| Data Preparation | Encodes categorical features and splits the dataset |
+| Regression from Scratch | Implements simple linear regression using NumPy |
+| Model Development | Trains regression models using scikit-learn |
+| Model Evaluation | Calculates regression metrics and cross-validation scores |
+| Model Interpretation | Analyses residuals, coefficients and feature importance |
+| Prediction Demonstration | Estimates the price of an example property |
+| Additional Validation | Investigates near-perfect prediction performance |
+
+## Technical Requirements Compliance
+
+| Technical Requirement | Implementation |
+| --- | --- |
+| Use scikit-learn | Implemented Linear, Polynomial, Decision Tree and Random Forest regression |
+| Proper train-test split | Used an 80:20 split with 240 training and 60 testing records |
+| Minimum three evaluation metrics | Calculated MAE, MSE, RMSE and R2 |
+| Visualize predictions vs actual values | Generated predictions_vs_actual.png |
+| Document model performance and insights | Created model_evaluation_report.md |
+| Linear regression from scratch | Implemented a custom NumPy regression model |
+| Cross-validation | Used five-fold cross-validation on training data |
+| Model improvement | Compared linear and nonlinear regression models |
+| Feature interpretation | Used permutation importance and coefficient analysis |
+| Reproducibility | Used fixed random seeds and preprocessing pipelines |
+
+## Working Application Screenshots
+
+The project is implemented as an executable Jupyter Notebook.
+The following screenshots demonstrate its working stages.
+
+### 1. Dataset Overview
+
+![Dataset Overview](screenshots/01_dataset_overview.png)
+
+### 2. Model Training
+
+![Model Training](screenshots/02_model_training.png)
+
+### 3. Model Evaluation
+
+![Model Evaluation](screenshots/03_model_evaluation.png)
+
+### 4. House Price Prediction
+
+![Prediction Demo](screenshots/04_prediction_demo.png)
+
+### 5. Final Model Results
+
+![Final Results](screenshots/05_final_results.png)
