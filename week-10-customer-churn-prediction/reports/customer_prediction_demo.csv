@@ -1,0 +1,6 @@
+Tenure,MonthlyCharges,TotalCharges,Contract,PaymentMethod,PaperlessBilling,SeniorCitizen,Actual Status,Predicted Status,Churn Probability (%)
+36,38,3792,One year,Bank Transfer,Yes,1,Retained,Retained,0.0
+15,40,510,Month-to-month,Bank Transfer,No,0,Retained,Retained,1.0
+57,187,774,One year,Bank Transfer,Yes,0,Retained,Retained,0.0
+18,188,2878,Month-to-month,Electronic Check,No,0,Retained,Retained,0.0
+57,123,5518,One year,Credit Card,Yes,1,Retained,Retained,0.0
