@@ -19,7 +19,7 @@ The objective is to transform raw sales data into meaningful business insights t
 ## Project Structure
 
 ```text
-Week-5/
+week-05/
 │
 ├── customer_analysis.ipynb
 ├── sales_data.csv
@@ -111,7 +111,7 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 Navigate to the project directory:
 
 ```bash
-cd Week-5
+cd week-05
 ```
 
 Install dependencies:

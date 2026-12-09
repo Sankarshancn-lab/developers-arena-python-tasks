@@ -110,7 +110,7 @@ git clone https://github.com/Sankarshancn-lab/developers-arena-python-tasks.git
 
 ```bash
 
-cd developers-arena-python-tasks/Week-2
+cd developers-arena-python-tasks/week-02
 
 ```
 
@@ -324,7 +324,7 @@ The project demonstrates fundamental Python concepts, including variables, user 
 
 ```text
 
-Week-2/
+week-02/
 
 ├── README.md
 

@@ -38,7 +38,7 @@ The project focuses on analysing a real sales dataset using Python and Pandas to
 
 ```text
 
-Week-3/
+week-03/
 
 │
 
@@ -116,13 +116,13 @@ pip install -r requirements.txt
 
 
 
-Navigate to the Week-3 directory:
+Navigate to the week-03 directory:
 
 
 
 ```bash
 
-cd Week-3
+cd week-03
 
 ```
 

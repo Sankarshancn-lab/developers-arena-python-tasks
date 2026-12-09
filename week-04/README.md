@@ -24,7 +24,7 @@ The objective is to build a complete data analysis pipeline that loads, validate
 ## Project Structure
 
 ```text
-Week-4/
+week-04/
 │
 ├── data/
 │   ├── sales_data.csv
@@ -110,7 +110,7 @@ git clone https://github.com/Sankarshancn-lab/developers-arena-python-tasks.git
 Navigate to the Week 4 directory:
 
 ```bash
-cd developers-arena-python-tasks/Week-4
+cd developers-arena-python-tasks/week-04
 ```
 
 Install dependencies:

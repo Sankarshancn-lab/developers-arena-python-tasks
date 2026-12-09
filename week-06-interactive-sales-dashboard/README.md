@@ -190,7 +190,7 @@ The dashboard calculates:
 
 ```text
 
-Week-6-Interactive-Sales-Dashboard/
+week-06-interactive-sales-dashboard/
 
 │
 
@@ -250,7 +250,7 @@ git clone YOUR\_GITHUB\_REPOSITORY\_URL
 
 ```bash
 
-cd Week-6-Interactive-Sales-Dashboard
+cd week-06-interactive-sales-dashboard
 
 ```
 

@@ -50,7 +50,7 @@ The dataset is used to analyze sales performance across different products and r
 ## 5. Project Structure
 
 ```text
-week-7-statistical-business-analysis/
+week-07-statistical-business-analysis/
 │
 ├── statistical_analysis.ipynb
 ├── business_data.csv
@@ -234,7 +234,7 @@ git clone https://github.com/Sankarshancn-lab/developers-arena-python-tasks.git
 ### Step 2: Navigate to the Project Directory
 
 ```bash
-cd developers-arena-python-tasks/week-7-statistical-business-analysis
+cd developers-arena-python-tasks/week-07-statistical-business-analysis
 ```
 
 ### Step 3: Create a Virtual Environment

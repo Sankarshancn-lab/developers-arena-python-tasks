@@ -173,7 +173,7 @@ housing markets.
 ### Installation Steps
 
 1. Clone the GitHub repository.
-2. Navigate to the week-9-house-price-prediction directory.
+2. Navigate to the week-09-house-price-prediction directory.
 3. Create a virtual environment using `python -m venv .venv`.
 4. Activate the environment on Windows using `.venv/Scripts/activate`.
 5. Install dependencies using `pip install -r requirements.txt`.
