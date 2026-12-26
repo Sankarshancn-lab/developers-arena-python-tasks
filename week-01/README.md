@@ -1,8 +1,8 @@
-\# Personal Introduction Program
+# Personal Introduction Program
 
 
 
-\## About the Project
+## About the Project
 
 
 
@@ -18,53 +18,53 @@ welcome message.
 
 
 
-\## Features
+## Features
 
 
 
-\- Collects the user's name
+- Collects the user's name
 
-\- Collects the user's age
+- Collects the user's age
 
-\- Collects the user's city
+- Collects the user's city
 
-\- Collects the user's favorite hobby
+- Collects the user's favorite hobby
 
-\- Displays a personalized welcome message
+- Displays a personalized welcome message
 
-\- Uses a simple and beginner-friendly interface
-
-
-
-\## Technologies Used
+- Uses a simple and beginner-friendly interface
 
 
 
-\- Python 3.13
+## Technologies Used
 
 
 
-\## Concepts Demonstrated
+- Python 3.13
 
 
 
-\- Variables
-
-\- Strings
-
-\- User input using input()
-
-\- Output using print()
-
-\- F-strings
-
-\- Comments
-
-\- Basic string formatting
+## Concepts Demonstrated
 
 
 
-\## Requirements
+- Variables
+
+- Strings
+
+- User input using input()
+
+- Output using print()
+
+- F-strings
+
+- Comments
+
+- Basic string formatting
+
+
+
+## Requirements
 
 
 
@@ -76,7 +76,7 @@ No external libraries are required.
 
 
 
-\## How to Run
+## How to Run
 
 
 
@@ -90,11 +90,11 @@ No external libraries are required.
 
 
 
-&#x20;  py -3.13 personal\_intro.py
+&#x20;  py -3.13 personal_intro.py
 
 
 
-\## Example Output
+## Example Output
 
 
 
@@ -118,7 +118,7 @@ No external libraries are required.
 
 
 
-\## Author
+## Author
 
 
 
@@ -126,7 +126,7 @@ Sankarshan CN
 
 
 
-\## Project
+## Project
 
 
 

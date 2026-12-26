@@ -1,8 +1,8 @@
-\# Week 3: Introduction to Data Analysis
+# Week 3: Introduction to Data Analysis
 
 
 
-\## Project: Sales Data Analysis
+## Project: Sales Data Analysis
 
 
 
@@ -14,25 +14,25 @@ The project focuses on analysing a real sales dataset using Python and Pandas to
 
 
 
-\## Objectives
+## Objectives
 
 
 
-\* Understand and explore a real-world CSV dataset.
+* Understand and explore a real-world CSV dataset.
 
-\* Load and analyse data using Pandas.
+* Load and analyse data using Pandas.
 
-\* Identify missing values and duplicate records.
+* Identify missing values and duplicate records.
 
-\* Perform data cleaning and preprocessing.
+* Perform data cleaning and preprocessing.
 
-\* Calculate key sales metrics.
+* Calculate key sales metrics.
 
-\* Generate meaningful business insights.
+* Generate meaningful business insights.
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
@@ -42,13 +42,13 @@ week-03/
 
 │
 
-├── sales\_analysis.py
+├── sales_analysis.py
 
-├── sales\_data.csv
+├── sales_data.csv
 
-├── cleaned\_sales\_data.csv
+├── cleaned_sales_data.csv
 
-├── analysis\_report.md
+├── analysis_report.md
 
 ├── requirements.txt
 
@@ -58,7 +58,7 @@ week-03/
 
 
 
-\## Dataset Information
+## Dataset Information
 
 
 
@@ -66,37 +66,37 @@ The dataset contains 100 sales transactions and the following columns:
 
 
 
-\* Date
+* Date
 
-\* Product
+* Product
 
-\* Quantity
+* Quantity
 
-\* Price
+* Price
 
-\* Customer\_ID
+* Customer_ID
 
-\* Region
+* Region
 
-\* Total\_Sales
-
-
-
-\## Technologies Used
+* Total_Sales
 
 
 
-\* Python
-
-\* Pandas
-
-\* CSV
-
-\* Git and GitHub
+## Technologies Used
 
 
 
-\## Installation
+* Python
+
+* Pandas
+
+* CSV
+
+* Git and GitHub
+
+
+
+## Installation
 
 
 
@@ -112,7 +112,7 @@ pip install -r requirements.txt
 
 
 
-\## How to Run
+## How to Run
 
 
 
@@ -134,13 +134,13 @@ Run the analysis:
 
 ```bash
 
-python sales\_analysis.py
+python sales_analysis.py
 
 ```
 
 
 
-\## Analysis Performed
+## Analysis Performed
 
 
 
@@ -166,7 +166,7 @@ python sales\_analysis.py
 
 
 
-\## Key Results
+## Key Results
 
 
 
@@ -188,17 +188,17 @@ python sales\_analysis.py
 
 
 
-\## Output Files
+## Output Files
 
 
 
-\* `cleaned\_sales\_data.csv` — Contains the cleaned dataset.
+* `cleaned_sales_data.csv` — Contains the cleaned dataset.
 
-\* `analysis\_report.md` — Contains the detailed analysis and business insights.
+* `analysis_report.md` — Contains the detailed analysis and business insights.
 
 
 
-\## Conclusion
+## Conclusion
 
 
 

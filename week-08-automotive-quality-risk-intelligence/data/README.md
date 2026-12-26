@@ -87,3 +87,20 @@ Validation report:
 Official source:
 
 https://www.nhtsa.gov/nhtsa-datasets-and-apis
+
+## Public Release and Local Data
+
+The original full datasets remain local pending redistribution and privacy review.
+
+Published schema-only files:
+
+- [Raw data schema](raw_data_schema.csv)
+- [Cleaned data schema](cleaned_data_schema.csv)
+
+These files contain column headers only.
+
+Official source: [NHTSA datasets and APIs](https://www.nhtsa.gov/nhtsa-datasets-and-apis).
+
+Exact reproduction requires original source snapshots and corresponding local artifacts.
+
+The dataset counts above describe the original local exports. Earlier copies may remain in Git history.

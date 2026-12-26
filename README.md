@@ -116,7 +116,7 @@ git clone https://github.com/Sankarshancn-lab/developers-arena-python-tasks.git
 cd developers-arena-python-tasks
 ```
 
-Each `week-*` directory is self-contained and has its own README; most also include a `requirements.txt`. To set up a project on Windows (Command Prompt), replace `week-03` with the project you want:
+Each `week-*` directory has its own README and project-specific setup instructions. Some projects require original datasets or generated local artifacts. To set up a project on Windows (Command Prompt), replace `week-03` with the project you want:
 
 ```bat
 cd week-03
@@ -125,11 +125,30 @@ call .venv\Scripts\activate.bat
 python -m pip install -r requirements.txt
 ```
 
+For macOS or Linux:
+
+    cd week-03
+    python3 -m venv .venv
+    source .venv/bin/activate
+    python -m pip install -r requirements.txt
+
+Run the Week 3 example from that directory:
+
+    python sales_analysis.py
+
 ### Capstone Reproducibility
 
-The public capstone release contains source code, aggregate results, documentation and selected screenshots. The customer dataset and serialized model artifacts are kept locally because redistribution rights are unverified. They are required to run the complete application and the artifact-dependent tests, so a fresh clone cannot reproduce everything. The test results above come from local runs, not an independent CI pipeline.
+The public capstone release contains source code, aggregate results, documentation and selected screenshots. The customer dataset and serialized model artifacts are kept locally because redistribution rights are unverified. They are required to run the complete application and the artifact-dependent tests, so a fresh clone cannot reproduce everything. The recorded 104-test result comes from the complete local project. Continuous integration runs a separate public subset that requires no private artifacts.
 
 See the [capstone setup guide](week-12-capstone/README.md) for details.
+
+---
+
+### Continuous Integration
+
+GitHub Actions runs a Week 4 Linux smoke test, Ruff code quality checks and selected artifact-independent capstone tests.
+
+[View CI runs](https://github.com/Sankarshancn-lab/developers-arena-python-tasks/actions).
 
 ---
 

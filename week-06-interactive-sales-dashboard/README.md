@@ -1,4 +1,4 @@
-\# Interactive Sales Analytics Dashboard
+# Interactive Sales Analytics Dashboard
 
 
 
@@ -6,7 +6,7 @@ An interactive sales analytics project developed using Python, Pandas, Seaborn, 
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -18,37 +18,37 @@ The project combines exploratory data analysis, statistical visualization, and i
 
 
 
-\## Technologies Used
+## Technologies Used
 
 
 
-\- Python
+- Python
 
-\- Pandas
+- Pandas
 
-\- NumPy
+- NumPy
 
-\- Matplotlib
+- Matplotlib
 
-\- Seaborn
+- Seaborn
 
-\- Plotly
+- Plotly
 
-\- Streamlit
+- Streamlit
 
-\- Jupyter Notebook
+- Jupyter Notebook
 
-\- IPyWidgets
-
-
-
-\## Dataset
+- IPyWidgets
 
 
 
-\*\*Dataset:\*\* Sales Transaction Dataset  
+## Dataset
 
-\*\*File:\*\* `data/sales\_data.csv`
+
+
+**Dataset:** Sales Transaction Dataset
+
+**File:** `data/sales_data.csv`
 
 
 
@@ -68,11 +68,11 @@ The dataset contains 100 sales records and the following columns:
 
 | Price | Unit price |
 
-| Customer\_ID | Unique customer identifier |
+| Customer_ID | Unique customer identifier |
 
 | Region | Sales region |
 
-| Total\_Sales | Total transaction sales value |
+| Total_Sales | Total transaction sales value |
 
 
 
@@ -80,87 +80,87 @@ The dataset covers five products across four regions.
 
 
 
-\## Project Features
+## Project Features
 
 
 
-\### 1. Data Analysis and Visualization
+### 1. Data Analysis and Visualization
 
 
 
-\- Sales distribution analysis
+- Sales distribution analysis
 
-\- Product-wise sales performance
+- Product-wise sales performance
 
-\- Regional sales analysis
+- Regional sales analysis
 
-\- Sales distribution using boxplots
+- Sales distribution using boxplots
 
-\- Violin plot analysis
+- Violin plot analysis
 
-\- Correlation heatmap
+- Correlation heatmap
 
-\- Statistical analysis using mean, median and standard deviation
+- Statistical analysis using mean, median and standard deviation
 
-\- Outlier detection using the IQR method
+- Outlier detection using the IQR method
 
-\- Monthly sales trend analysis
+- Monthly sales trend analysis
 
-\- Quantity versus total sales analysis
-
-
-
-\### 2. Interactive Visualizations
+- Quantity versus total sales analysis
 
 
 
-\- Interactive monthly sales trend
-
-\- Product-wise sales performance
-
-\- Regional sales performance
-
-\- Interactive customer performance analysis
-
-\- Product performance analysis
-
-\- Interactive Plotly charts
-
-\- Interactive product filtering using IPyWidgets
+### 2. Interactive Visualizations
 
 
 
-\### 3. Streamlit Dashboard
+- Interactive monthly sales trend
+
+- Product-wise sales performance
+
+- Regional sales performance
+
+- Interactive customer performance analysis
+
+- Product performance analysis
+
+- Interactive Plotly charts
+
+- Interactive product filtering using IPyWidgets
 
 
 
-\- Interactive region filter
-
-\- Product filter
-
-\- Date range filter
-
-\- Key business performance indicators
-
-\- Monthly sales trend visualization
-
-\- Product sales performance chart
-
-\- Regional sales performance chart
-
-\- Product quantity analysis
-
-\- Customer sales analysis
-
-\- Top 5 products by sales
-
-\- Top 5 customers by sales
-
-\- Dynamic dataset overview
+### 3. Streamlit Dashboard
 
 
 
-\## Key Business Metrics
+- Interactive region filter
+
+- Product filter
+
+- Date range filter
+
+- Key business performance indicators
+
+- Monthly sales trend visualization
+
+- Product sales performance chart
+
+- Regional sales performance chart
+
+- Product quantity analysis
+
+- Customer sales analysis
+
+- Top 5 products by sales
+
+- Top 5 customers by sales
+
+- Dynamic dataset overview
+
+
+
+## Key Business Metrics
 
 
 
@@ -168,23 +168,23 @@ The dashboard calculates:
 
 
 
-\- Total Sales
+- Total Sales
 
-\- Total Quantity Sold
+- Total Quantity Sold
 
-\- Total Transactions (sales records)
+- Total Transactions (sales records)
 
-\- Unique Customers
+- Unique Customers
 
-\- Average Sales per Record
+- Average Sales per Record
 
-\- Number of Products
+- Number of Products
 
-\- Filtered Records
+- Filtered Records
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
@@ -196,7 +196,7 @@ week-06-interactive-sales-dashboard/
 
 ├── data/
 
-│   └── sales\_data.csv
+│   └── sales_data.csv
 
 │
 
@@ -216,7 +216,7 @@ week-06-interactive-sales-dashboard/
 
 ├── dashboard.py
 
-├── dashboard\_demo.gif
+├── dashboard_demo.gif
 
 ├── requirements.txt
 
@@ -228,23 +228,23 @@ week-06-interactive-sales-dashboard/
 
 
 
-\## Installation and Setup
+## Installation and Setup
 
 
 
-\### 1. Clone the Repository
+### 1. Clone the Repository
 
 
 
 ```bash
 
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
+git clone https://github.com/Sankarshancn-lab/developers-arena-python-tasks.git
 
 ```
 
 
 
-\### 2. Navigate to the Project Directory
+### 2. Navigate to the Project Directory
 
 
 
@@ -256,7 +256,7 @@ cd week-06-interactive-sales-dashboard
 
 
 
-\### 3. Install Dependencies
+### 3. Install Dependencies
 
 
 
@@ -268,7 +268,7 @@ pip install -r requirements.txt
 
 
 
-\### 4. Run the Streamlit Dashboard
+### 4. Run the Streamlit Dashboard
 
 
 
@@ -280,7 +280,7 @@ python -m streamlit run dashboard.py
 
 
 
-\### 5. Open the Application
+### 5. Open the Application
 
 
 
@@ -296,7 +296,7 @@ http://localhost:8501
 
 
 
-\## Key Insights
+## Key Insights
 
 
 
@@ -304,55 +304,62 @@ The analysis provides insights into:
 
 
 
-\- Product-wise revenue contribution.
+- Product-wise revenue contribution.
 
-\- Regional sales performance.
+- Regional sales performance.
 
-\- Monthly revenue fluctuations.
+- Monthly revenue fluctuations.
 
-\- Quantity and sales relationships.
+- Quantity and sales relationships.
 
-\- Highest-performing products.
+- Highest-performing products.
 
-\- Highest-performing customers.
+- Highest-performing customers.
 
-\- Distribution and variation in transaction values.
-
-
-
-\## Learning Outcomes
+- Distribution and variation in transaction values.
 
 
 
-\- Data cleaning and preprocessing using Pandas.
-
-\- Exploratory Data Analysis.
-
-\- Statistical analysis and outlier detection.
-
-\- Data visualization using Matplotlib and Seaborn.
-
-\- Interactive visualization using Plotly.
-
-\- Interactive widgets using IPyWidgets.
-
-\- Building web-based dashboards using Streamlit.
-
-\- Extracting meaningful business insights from sales data.
+## Learning Outcomes
 
 
 
-\## Project Information
+- Data cleaning and preprocessing using Pandas.
+
+- Exploratory Data Analysis.
+
+- Statistical analysis and outlier detection.
+
+- Data visualization using Matplotlib and Seaborn.
+
+- Interactive visualization using Plotly.
+
+- Interactive widgets using IPyWidgets.
+
+- Building web-based dashboards using Streamlit.
+
+- Extracting meaningful business insights from sales data.
 
 
 
-\*\*Program:\*\* Developers Arena – Python Development
+## Project Information
 
 
 
-\*\*Task:\*\* Week 6 – Data Visualization Mastery
+**Program:** Developers Arena – Python Development
 
 
 
-\*\*Project:\*\* Interactive Sales Analytics Dashboard
+**Task:** Week 6 – Data Visualization Mastery
 
+
+
+**Project:** Interactive Sales Analytics Dashboard
+
+
+
+## Interactive HTML Exports
+
+The HTML charts use a versioned Plotly CDN and require an internet connection.
+
+Launch the notebook from its project directory to resolve relative data paths.

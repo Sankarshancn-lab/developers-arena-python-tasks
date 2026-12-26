@@ -52,3 +52,5 @@ desktop.ini
 *.pickle
 *.npz
 *.parquet
+/data/raw_data.csv
+/data/cleaned_data.csv
