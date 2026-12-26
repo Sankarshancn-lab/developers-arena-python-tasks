@@ -1,0 +1,33 @@
+{
+  "evaluation_scope": "100-record internal frozen holdout",
+  "model": "random_forest__without_total_charges_and_senior_citizen",
+  "features": [
+    "Tenure",
+    "MonthlyCharges",
+    "Contract",
+    "PaymentMethod",
+    "PaperlessBilling"
+  ],
+  "threshold": 0.6212785187464287,
+  "metrics": {
+    "average_precision": 0.9527629233511588,
+    "roc_auc": 0.9918283963227783,
+    "precision": 0.8181818181818182,
+    "recall": 0.8181818181818182,
+    "f1": 0.8181818181818182,
+    "accuracy": 0.96,
+    "confusion_matrix": [
+      [
+        87,
+        2
+      ],
+      [
+        2,
+        9
+      ]
+    ]
+  },
+  "top10_capture": 0.8181818181818182,
+  "top20_capture": 1.0,
+  "local_tests_passed": 104
+}
